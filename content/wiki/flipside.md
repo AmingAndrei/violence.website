@@ -27,7 +27,7 @@ The FLIPSIDE is dimensionally expanding, as the negation effect slowly erodes at
 
 <div class="hex-grid">
 
-<a href="#" class="hex-tile">
+<a href="/wiki/flipside/pandiavolum" class="hex-tile">
   <span class="hex-tile__shape">
     <span class="hex-tile__edge"></span>
     <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>

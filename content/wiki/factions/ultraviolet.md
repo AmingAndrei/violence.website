@@ -64,7 +64,7 @@ Ultraviolet makes extensive use of the [[signal_stations|Signal Stations]] surro
 # .assets
 <div class="bestiary-divider"></div>
 
-- The Spine, unofficial headquarters shared with the [[pale|Pale]];
+- The [[Spine]], unofficial headquarters shared with the [[pale|Pale]];
 - [[signal_stations|Signal Stations]], partial ownership with the [[pale|Pale]];
 - [[jumpstarters|Jumpstarters]];
 - [[relocation_cages|Relocation cages]].

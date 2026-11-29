@@ -20,7 +20,7 @@ The Radio Computer Network is an interconnected computer network utilising radio
 
 Standard RCs are composed of a main unit that comes integrated with a screen and keyboard. More advanced models come with just the main unit, allowing the user to connect their own screen and keyboard. While most tasks can be done through the keyboard alone, a 'bug' pointing device is considered a standard accessory. Each RC comes integrated with a modem.
 
-A server of the Network is made up of an extremely compact matrix of silicon lattices that store data as etched micro-markings and light signals, suspended in a vacuum. Additional relays are used to better coordinate the link between the servers and the RCs. After the [[devil_parade|Parade]], only one running master server is housed within the Spine.
+A server of the Network is made up of an extremely compact matrix of silicon lattices that store data as etched micro-markings and light signals, suspended in a vacuum. Additional relays are used to better coordinate the link between the servers and the RCs. After the [[devil_parade|Parade]], only one running master server is housed within the [[Spine]].
 # .specs
 <div class="bestiary-divider"></div>
 

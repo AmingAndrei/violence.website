@@ -15,7 +15,20 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
 
 <div class="timeline">
 
-  <div class="timeline__item">
+  <a class="timeline__item timeline__item--film" href="/timeline/supreme_act_of_violence">
+    <span class="timeline__node"></span>
+    <span class="timeline__film">
+      <span class="timeline__perf"></span>
+      <span class="timeline__frame" style="background-image:url('/assets/placeholder.gif');"></span>
+      <span class="timeline__caption">
+        <span class="timeline__date">~6000 AAV~</span>
+        <span class="timeline__name">SUPREME ACT OF VIOLENCE</span>
+      </span>
+      <span class="timeline__perf"></span>
+    </span>
+  </a>
+  
+  <div class="timeline__item timeline__item--break" style="--y: 4000">
     <span class="timeline__node"></span>
     <span class="timeline__label">
       <span class="timeline__date">~2000 AAV</span>
@@ -116,7 +129,15 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
     </span>
   </div>
 
-  <a class="timeline__item timeline__item--film timeline__item--yellow" style="--y: 9; --m: 2; --d: 9" href="/books/yellow">
+ <div class="timeline__item" style="--y: 5">
+    <span class="timeline__node"></span>
+    <span class="timeline__label">
+      <span class="timeline__date">5 AV</span>
+      <span class="timeline__name"><a href="/wiki/sol/kraterwerk">KRATERWERK</a> IS ESTABLISHED</span>
+    </span>
+  </div>
+
+  <a class="timeline__item timeline__item--film timeline__item--yellow" style="--y: 5; --m: 3; --d: 10" href="/books/yellow">
     <span class="timeline__node"></span>
     <span class="timeline__film">
       <span class="timeline__perf"></span>

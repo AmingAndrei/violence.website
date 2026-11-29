@@ -37,7 +37,7 @@ Compared to the [[flipside|FLIPSIDE]], Sol has a rather low [[anima|Anima]] reso
   <span class="hex-tile__name">.signal<wbr>_stations</span>
 </a>
 
-<a href="#" class="hex-tile">
+<a href="/wiki/sol/spine" class="hex-tile">
   <span class="hex-tile__shape">
     <span class="hex-tile__edge"></span>
     <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
@@ -45,7 +45,7 @@ Compared to the [[flipside|FLIPSIDE]], Sol has a rather low [[anima|Anima]] reso
   <span class="hex-tile__name">.spine</span>
 </a>
 
-<a href="#" class="hex-tile">
+<a href="/wiki/sol/foundation" class="hex-tile">
   <span class="hex-tile__shape">
     <span class="hex-tile__edge"></span>
     <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
@@ -53,7 +53,15 @@ Compared to the [[flipside|FLIPSIDE]], Sol has a rather low [[anima|Anima]] reso
   <span class="hex-tile__name">.foundation</span>
 </a>
 
-<a href="#" class="hex-tile">
+<a href="/wiki/sol/sarcophagus" class="hex-tile">
+  <span class="hex-tile__shape">
+    <span class="hex-tile__edge"></span>
+    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
+  </span>
+  <span class="hex-tile__name">.sarcophagus</span>
+</a>
+
+<a href="/wiki/sol/choir_cathedral" class="hex-tile">
   <span class="hex-tile__shape">
     <span class="hex-tile__edge"></span>
     <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
@@ -61,12 +69,12 @@ Compared to the [[flipside|FLIPSIDE]], Sol has a rather low [[anima|Anima]] reso
   <span class="hex-tile__name">.choir<wbr>_cathedral</span>
 </a>
 
-<a href="#" class="hex-tile">
+<a href="/wiki/sol/kraterwerk" class="hex-tile">
   <span class="hex-tile__shape">
     <span class="hex-tile__edge"></span>
     <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
   </span>
-  <span class="hex-tile__name">.kraterwerks</span>
+  <span class="hex-tile__name">.kraterwerk</span>
 </a>
 
 <a href="/wiki/sol/rojachert" class="hex-tile">

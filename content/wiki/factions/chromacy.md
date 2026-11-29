@@ -34,7 +34,7 @@ The supreme authority and object of worship of Chromaticism is Fair Lady Chroma,
 The Oracle Machine is a unique device constructed ~2000 [[timeline|AAV]], originally intended to analyse the possible futures of [[humans|humanity]]. Believed to communicate directly with Fair Lady Chroma, it serves as the Chromacy's primary means of interpreting the Golden Path. It is continuously repaired and upgraded to improve the accuracy of its readings.
 ## …/conductors
 
-The Chromacy is collectively governed by ten Conductors, who reside in the Choir Cathedral and oversee the administration and interpretation of Chromaticism. Among them, one is appointed Great Conductor, acting primarily as the organisation's representative and mouthpiece, without possessing additional authority over the others.
+The Chromacy is collectively governed by ten Conductors, who reside in the [[choir_cathedral|Choir Cathedral]] and oversee the administration and interpretation of Chromaticism. Among them, one is appointed Great Conductor, acting primarily as the organisation's representative and mouthpiece, without possessing additional authority over the others.
 
 Conductors are selected through the Oracle Machine, with Precentors submitting nominations for consideration. The Great Conductor is elected similarly by the Conductors, whenever the position becomes vacant.
 
@@ -63,5 +63,5 @@ Initiation into Chromaticism is exceptionally difficult, with the overwhelming m
 # .assets
 <div class="bestiary-divider"></div>
 
-- The Choir Cathedral;
+- The [[choir_cathedral|Choir Cathedral]];
 - The Oracle Machine.

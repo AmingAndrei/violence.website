@@ -56,7 +56,7 @@ All decisions made by the Congress remain subordinate to the authority of the Ex
 The Pale maintains a mixed economy, retaining state ownership of essential resources and production while permitting private enterprise under government regulation. Private wealth and luxury goods are permitted, although economic influence deemed threatening to the Pale or its citizens is subject to severe restrictions and, in some cases, culling.
 ## …/justice
 
-The Pale employs a predominantly rehabilitative justice system, reserving its harshest punishments for offences threatening the security and continued existence of [[city_zero|City Zero]]. These include attempts to sabotage its security grid or life support systems, unauthorized attempts to access its foundations, working as an Operator without being a member of [[ultraviolet|Ultraviolet]], and assassination attempts against members of the Pale, [[ultraviolet|Ultraviolet]] or the [[chromacy|Chromacy]].
+The Pale employs a predominantly rehabilitative justice system, reserving its harshest punishments for offences threatening the security and continued existence of [[city_zero|City Zero]]. These include attempts to sabotage the [[signal_stations|Signal Stations]] or life support systems, unauthorized attempts to access its [[foundation]] or the [[spine|Spine]], working as an Operator without being a member of [[ultraviolet|Ultraviolet]], and assassination attempts against members of the Pale, [[ultraviolet|Ultraviolet]] or the [[chromacy|Chromacy]].
 ## …/liberties
 
 Citizens are afforded broad civil liberties, including freedom of speech and association, religion, privacy, bodily autonomy and political participation. Both personal and private property are legally protected. Healthcare, housing, education and emergency services are provided free of charge. A welfare system additionally provides food and utilities for citizens unable to work due to medical conditions. Freedom of movement remains restricted to the confines of [[city_zero|City Zero]].
@@ -64,10 +64,10 @@ Citizens are afforded broad civil liberties, including freedom of speech and ass
 <div class="bestiary-divider"></div>
 
 - [[city_zero|City Zero]];
-- The Spine;
+- The [[Spine]];
 - [[radio_computer_network|Radio Computer Network]];
 - [[venom_project|VENOM project]];
 - Most material extraction sites in the [[flipside|FLIPSIDE]], run by hired [[ultraviolet|Ultraviolet]] Operators;
 - [[signal_stations|Signal Stations]], partial ownership with [[ultraviolet|Ultraviolet]];
 - [[Absolutes]]:
-	- [[nightmare_shackles|Nightmare Shackle]] (Green), used to bind Violence Against God inside the Sarcophagus.
+	- [[nightmare_shackles|Nightmare Shackle]] (Green), used to bind Violence Against God inside the [[Sarcophagus]].
