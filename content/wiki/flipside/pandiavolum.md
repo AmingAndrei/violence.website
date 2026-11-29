@@ -26,4 +26,4 @@ The outer ring of the city is bright, sprawling maze, with halls and courtyards 
 The inner ring of the city is covered in darkness, composed of a forest of twisted grey trees. The sky is pitch black, with numerous [[blood]]-red stars dotting the sky.
 ## …/tree
 
-At the centre of Pandiavolum is an hundred kilometre tall tree, with glowing, [[blood]]-red leaves, growing from the corpse of /ʔaːˈdaːm/.
+At the centre of Pandiavolum is an hundred kilometre-tall tree, with glowing, [[blood]]-red leaves, growing from the corpse of /ʔaːˈdaːm/.

@@ -39,5 +39,5 @@ The Supreme Acts are virtually immortal. While they can be killed (which is by i
 # .assets
 <div class="bestiary-divider"></div>
 
-- Pandiavolum;
+- [[pandiavolum|Pandiavolum]];
 - [[shaper|Shaper]].

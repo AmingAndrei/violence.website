@@ -25,7 +25,7 @@ As a group, Devils share little to no similarity with each other. No two Devil t
 
 All of these traits are because, unlike regular life forms, Devils are entirely made out of [[anima|Anima]], drawing from the imprints of life that exists, once existed, or never existed at all. This is also what allows them to regenerate from [[divine_flame|Divine Flame]], as the excess [[anima|Anima]] chokes out the flame, with the only only temporarily preventing regeneration. The only to permanently hurt a Devil is if the attack is imbued with the [[blue_rose|Blue Rose]].
 
-Each individual Devil creates a noticeable amplifier effect, causing the immediate [[anima|Anima]] resonance to spike. Pandiavolum, which has the highest [[anima|Anima]] resonance across dimensions, is home to the largest and strongest Devil population.
+Each individual Devil creates a noticeable amplifier effect, causing the immediate [[anima|Anima]] resonance to spike. [[pandiavolum|Pandiavolum]], which has the highest [[anima|Anima]] resonance across dimensions, is home to the largest and strongest Devil population.
 
 ¹ This rule is bypassed by some types by reworking parts of their biology into somewhat functional eyes, though true eyes are still absent.<br>
 ² The threshold for Devils experiencing [[fear]] to empower other Devils is significantly higher than that of other types, to the point it can be considered a non-factor in a majority of cases.

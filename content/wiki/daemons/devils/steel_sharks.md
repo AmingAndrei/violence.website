@@ -68,7 +68,7 @@ Steel Sharks fall into several categories, determining their general abilities, 
 
 The only way to kill a Steel Shark is to damage its engine. All other types of damage will not affect their senses and only partially slow them down, with a single engine rev being capable of regenerating one third of their body mass.
 
-Damage to the engine will redirect all healing towards the engine, and if severe enough, will either require the [[anima|Anima]] resonance of Pandiavolum to heal, or kill the Steel Shark. 
+Damage to the engine will redirect all healing towards the engine, and if severe enough, will either require the [[anima|Anima]] resonance of [[pandiavolum|Pandiavolum]] to heal, or kill the Steel Shark. 
 
 Water can also dampen a Steel Shark's strength by flooding its engine and preventing maximum output.
 ## …/low_[[anima]]
@@ -79,7 +79,7 @@ To combat their obvious weakness of requiring a large [[anima|Anima]] resonance 
 # .reproduction
 <div class="bestiary-divider"></div>
 
-Steel Sharks do not reproduce. They coalesce within Pandiavolum when [[anima|Anima]] resonance exceeds a certain threshold. All [[devils]] types will instinctively and unconsciously attempt to create the right conditions for a Steel Shark protoform to form, which, when reaching a critical threshold, will instantly mature into a full Steel Shark.
+Steel Sharks do not reproduce. They coalesce within [[pandiavolum|Pandiavolum]] when [[anima|Anima]] resonance exceeds a certain threshold. All [[devils]] types will instinctively and unconsciously attempt to create the right conditions for a Steel Shark protoform to form, which, when reaching a critical threshold, will instantly mature into a full Steel Shark.
 # .diet
 <div class="bestiary-divider"></div>
 
