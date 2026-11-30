@@ -76,7 +76,15 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
     </span>
   </a>
 
-  <div class="timeline__item" style="--m: 3; --d: 5">
+ <div class="timeline__item" style="--d: 18">
+    <span class="timeline__node"></span>
+    <span class="timeline__label">
+      <span class="timeline__date">24.08.52 AAV</span>
+      <span class="timeline__name">THE <a href="/wiki/factions/world_authority">WORLD AUTHORITY</a> IS FOUNDED</span>
+    </span>
+  </div>
+
+  <div class="timeline__item" style="--m: 2; --d: 16">
     <span class="timeline__node"></span>
     <span class="timeline__label">
       <span class="timeline__date">11.11.52 AAV</span>
@@ -117,7 +125,7 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
     <span class="timeline__node"></span>
     <span class="timeline__label">
       <span class="timeline__date">11.03.0 AAV/AV</span>
-      <span class="timeline__name">THE <a href="/wiki/technology/acheron_project">ACHERON PROJECT</a> DISBANDS</span>
+      <span class="timeline__name">THE <a href="/wiki/technology/acheron_project">ACHERON PROJECT</a> and <a href="/wiki/factions/world_authority">WORLD AUTHORITY</a> DISBAND</span>
     </span>
   </div>
 

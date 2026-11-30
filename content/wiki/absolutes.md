@@ -75,20 +75,12 @@ Absolutes do have one counter, that being [[hellfire|Hellfire]], which can not o
     <div class="absolutes-card__label">.ring_a_ring_o'<wbr>_roses</div>
   </a>
 
-  <a class="absolutes-card" href="#">
+  <a class="absolutes-card" href="/wiki/absolutes/eight_handled_sword">
     <div class="absolutes-card__frame" style="background-image:url('/assets/placeholder.gif');">
       <span class="absolutes-card__corner absolutes-card__corner--tl"></span>
       <span class="absolutes-card__corner absolutes-card__corner--br"></span>
     </div>
     <div class="absolutes-card__label">.eight_handled<wbr>_sword</div>
   </a>
-
- <a class="absolutes-card" href="#">
-    <div class="absolutes-card__frame" style="background-image:url('/assets/placeholder.gif');">
-      <span class="absolutes-card__corner absolutes-card__corner--tl"></span>
-      <span class="absolutes-card__corner absolutes-card__corner--br"></span>
-    </div>
-    <div class="absolutes-card__label">.black_knife</div>
-  </a>
-
+  
 </div>

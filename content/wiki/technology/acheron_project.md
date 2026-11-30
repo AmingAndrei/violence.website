@@ -18,7 +18,7 @@ The Acheron project was a clandestine research project responsible for officiall
 # .history
 <div class="bestiary-divider"></div>
 
-The Acheron project was founded in 33 [[timeline|AAV]] by a coalition of governments. In 32 [[timeline|AAV]], Mihaela Rebreanu became the director of the entire project, up until its dissolution in 0 [[timeline|AAV]]/[[timeline|AV]].
+The Acheron project was founded in 33 [[timeline|AAV]] by the [[world_authority|World Authority]]. In 32 [[timeline|AAV]], Mihaela Rebreanu became the director of the entire project, up until its dissolution in 0 [[timeline|AAV]]/[[timeline|AV]].
 # .goals
 <div class="bestiary-divider"></div>
 
