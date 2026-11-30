@@ -23,7 +23,7 @@ The Nightmare Shackles resemble stone cubes, with a side length of ~10 cm. They 
 # .abilities
 <div class="bestiary-divider"></div>
 
-Created in the same process that birthed the [[supreme_acts_of_violence|Supreme Acts of Violence]] to act as counterbalance to their existence, the Nightmare Shackles transform into multiple chains, restraining the target they were pointed at. The amount of chains and the way they bind their target depends entirely upon the difficulty of restraining it. Once activated, a Nightmare Shackle can only be deactivated by the person that first activated it.
+Created during the [[violence_against_self|Violence Against Self]], the Nightmare Shackles transform into multiple chains, restraining the target they were pointed at. The amount of chains and the way they bind their target depends entirely upon the difficulty of restraining it. Once activated, a Nightmare Shackle can only be deactivated by the person that first activated it.
 
 The chains will counter any attempt at breaking them by redirecting the energy into reinforcing themselves, shown through glowing in their respective colour, meaning struggle will only make them harder to break. They will keep the target in a form of virtual immortality and conscious suspended animation.
 

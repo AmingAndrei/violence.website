@@ -27,7 +27,7 @@ The Supreme Acts have no agenda besides their own, which consists mostly of doin
 # .structure
 <div class="bestiary-divider"></div>
 
-The Supreme Acts are a trio of physical embodiments of violence of the highest degree. These are:
+The Supreme Acts are a trio of physical embodiments of violence of the highest degree, born from the [[violence_against_self|Violence Against Self]]. These are:
 
 - Violence Against God;
 - Violence Against Art;

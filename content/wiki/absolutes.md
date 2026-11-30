@@ -51,7 +51,7 @@ Absolutes do have one counter, that being [[hellfire|Hellfire]], which can not o
     <div class="absolutes-card__label">.nv_deogen</div>
   </a>
 
-  <a class="absolutes-card" href="#">
+  <a class="absolutes-card" href="/wiki/absolutes/twin_mirrors">
     <div class="absolutes-card__frame" style="background-image:url('/assets/placeholder.gif');">
       <span class="absolutes-card__corner absolutes-card__corner--tl"></span>
       <span class="absolutes-card__corner absolutes-card__corner--br"></span>

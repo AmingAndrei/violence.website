@@ -20,4 +20,4 @@ Angels are sapient, and immensely powerful. They are to [[humans]] what [[humans
 
 Angels reproduce through factory production, casting porcelain shells into which they pour harvested organic mass. The process can sometimes give birth to physically incomplete Angels. They do not need to eat, although they can. They are immune to the [[flipside|FLIPSIDE]]'s negation effect, but not to the effects of the [[toxin]].
 
-The arrival of the [[supreme_acts_of_violence|Supreme Acts of Violence]] and of [[devils|Devils]] brought an end to their stagnation, and caused them to retreat into hiding. The Angels then created the [[cursed_nails|Cursed Nails]] as a way of permanently killing the [[supreme_acts_of_violence|Supreme Acts]], although most of the Nails were destroyed by Violence Against Nature.
+After the [[violence_against_self|Violence Against Self]], they retreated into hiding. The Angels then created the [[cursed_nails|Cursed Nails]] as a way of permanently killing the [[supreme_acts_of_violence|Supreme Acts]], although most of the Nails were destroyed by Violence Against Nature.

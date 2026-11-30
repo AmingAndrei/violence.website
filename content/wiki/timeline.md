@@ -15,14 +15,14 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
 
 <div class="timeline">
 
-  <a class="timeline__item timeline__item--film" href="/timeline/supreme_act_of_violence">
+  <a class="timeline__item timeline__item--film" href="/wiki/timeline/violence_against_self">
     <span class="timeline__node"></span>
     <span class="timeline__film">
       <span class="timeline__perf"></span>
       <span class="timeline__frame" style="background-image:url('/assets/placeholder.gif');"></span>
       <span class="timeline__caption">
         <span class="timeline__date">~6000 AAV~</span>
-        <span class="timeline__name">SUPREME ACT OF VIOLENCE</span>
+        <span class="timeline__name">VIOLENCE AGAINST SELF</span>
       </span>
       <span class="timeline__perf"></span>
     </span>
