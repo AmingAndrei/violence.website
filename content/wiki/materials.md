@@ -5,7 +5,7 @@ tags:
   - material
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
-<br><br>
+<br>
 <div class="material-grid material-grid--labels-visible">
 
 <a href="/wiki/materials/anima" class="material-card">

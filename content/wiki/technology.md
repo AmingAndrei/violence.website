@@ -13,7 +13,7 @@ aliases:
       <span class="absolutes-card__corner absolutes-card__corner--tl"></span>
       <span class="absolutes-card__corner absolutes-card__corner--br"></span>
     </div>
-    <div class="absolutes-card__label">.rc_network</div>
+    <div class="absolutes-card__label">.radio_computer<wbr>_network</div>
 </a>
 
 <a class="absolutes-card" href="/wiki/technology/fae_automata">
@@ -61,7 +61,7 @@ aliases:
       <span class="absolutes-card__corner absolutes-card__corner--tl"></span>
       <span class="absolutes-card__corner absolutes-card__corner--br"></span>
     </div>
-    <div class="absolutes-card__label">.bk_satellite</div>
+    <div class="absolutes-card__label">.black_knight<wbr>_satellite</div>
 </a>
 
 <a class="absolutes-card" href="/wiki/technology/venom_project">

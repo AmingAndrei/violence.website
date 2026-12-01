@@ -44,9 +44,9 @@ Steel Sharks are absurdly durable. The metal their cells are composed of is hard
 Steel Sharks can absorb medium to small objects and devices. Once they make direct contact with said device or object, the cells and mechanical structure of the Steel Shark will disassemble it into its smallest possible components, storing them in its body. These components can then be rebuilt on command, recreating the object perfectly. This extends to all sorts of trinkets, and they can even combine some of the stored objects into different ones during reassembly, which they can effortlessly split back again.
 ## …/radio_manipulation
 
-Steel Sharks are able to interact with radio waves. They can both hear them, understanding whatever is transmitted through the frequency, and respond. When speaking, Steel Sharks emit both audible sound and radio waves, and they cannot speak through just one or the other. 
+Steel Sharks are able to interact with radio waves. They can both hear them, understanding whatever is transmitted through the frequency, and respond. When speaking, Steel Sharks emit both audible sound and radio waves.
 
-In their low energy state, they can only communicate through radio, along with clanking. They can intercept all frequencies at once, and can choose to speak at any frequency or at every frequency at once.
+In their low-energy state, they can only communicate through radio, along with clanking. They can intercept all frequencies at once, and can choose to whether to speak on one or all of them.
 
 Because of this ability, Steel Sharks can directly interact with radio devices such as the [[radio_computer_network|Radio Computer Network]], as they can intercept the signals and modify them to their liking.
 ## …/forms
@@ -73,7 +73,7 @@ Damage to the engine will redirect all healing towards the engine, and if severe
 Water can also dampen a Steel Shark's strength by flooding its engine and preventing maximum output.
 ## …/low_[[anima]]
 
-Steel Sharks are the most [[anima|Anima]]-dependent [[devils|Devil]] type, and require an absurdly high [[anima|Anima]] resonance, only found in the [[flipside|FLIPSIDE]]. On [[sol|Sol]], they will eventually collapse into a low energy state. In this state, they vaguely resemble large weaponry, and remain fully conscious.
+Steel Sharks are the most [[anima|Anima]]-dependent [[devils|Devil]] type, and require an absurdly high [[anima|Anima]] resonance, only found in the [[flipside|FLIPSIDE]]. On [[sol|Sol]], they will eventually collapse into a low-energy state. In this state, they vaguely resemble large weaponry, and remain fully conscious.
 
 To combat their obvious weakness of requiring a large [[anima|Anima]] resonance to do anything, Steel Sharks consume [[blood]] as fuel. This also comes with a downside, as the Steel Shark is on a timer until the fuel runs out, and actions such as revving or using their maximum strength will drain it much faster. This also means that a Steel Shark can remain indefinitely active outside the [[flipside|FLIPSIDE]] if it has enough [[blood]].
 # .reproduction

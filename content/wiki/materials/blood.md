@@ -27,4 +27,4 @@ Blood is found and produced in the bodies of nearly all living beings.
 # .properties
 <div class="bestiary-divider"></div>
 
-Blood is rich in concentrated [[anima|Anima]], enough so that it can act as a direct source of physical, highly concentrated [[anima|Anima]]. The downside is that the [[anima|Anima]] will dissipate within seconds of the blood leaving the body.
+Blood is rich in concentrated [[anima|Anima]], enough so that it can act as a direct source of physical, highly concentrated form of it. The downside is that the [[anima|Anima]] will dissipate within seconds of the blood leaving the body.

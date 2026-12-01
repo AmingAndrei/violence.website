@@ -1,8 +1,8 @@
 ---
 title: FLIPSIDE
 tags:
-  - map
   - flipside
+  - dimension
 aliases:
   - FLIPSIDE
 ---

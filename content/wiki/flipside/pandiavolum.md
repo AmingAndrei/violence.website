@@ -1,7 +1,7 @@
 ---
 title: PANDIAVOLUM
 tags:
-  - sol
+  - flipside
 aliases:
   - Pandiavolum
 ---

@@ -1,8 +1,8 @@
 ---
 title: SOL
 tags:
-  - map
   - sol
+  - dimension
 aliases:
   - Sol
 ---

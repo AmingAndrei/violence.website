@@ -73,7 +73,7 @@ tags:
       </div>
       <img src="/assets/factions/sav_logo.png" class="material-card__icon" alt="Supreme Acts of Violence"/>
     </div>
-    <span class="material-card__label">.sav</span>
+    <span class="material-card__label">.supreme_acts<wbr>_of_violence</span>
   </a>
 
  <a href="/wiki/factions/nikis_clean-up_crew" class="material-card">
@@ -99,7 +99,7 @@ tags:
         <span class="material-card__corner material-card__corner--bl"></span>
         <span class="material-card__corner material-card__corner--br"></span>
       </div>
-      <img src="/assets/placeholder_icon.svg" class="material-card__icon" alt="Niki's Clean-Up Crew"/>
+      <img src="/assets/placeholder_icon.svg" class="material-card__icon" alt="World Authority"/>
     </div>
     <span class="material-card__label">.world_authority</span>
   </a>
