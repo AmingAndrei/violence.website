@@ -21,7 +21,7 @@ The entire type is incidental, born as a side effect of Violence Against Art's e
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Vespers are self-aware and extremely intelligent. Their speech has the [[devils|Devil]] property of being automatically translated in the listener's mother language. Despite having the capacity for extreme violence, they are otherwise mostly cooperative and social.
+Vespers are self-aware and extremely intelligent. Their speech has the [[devils|Devil]] property of being automatically translated in the listener's mother language. Despite having the capacity for extreme violence, they are otherwise mostly cooperative and social. They natively write and read in [[vscript|Vscript]].
 # .abilities
 <div class="bestiary-divider"></div>
 
