@@ -42,6 +42,9 @@ While they can be upgraded and repaired, Shells cannot be reliably swapped, as t
 Most sensors and motoric controls are located in the head, which means Somas can enter a catatonic state if their head is injured or severed. 
 ## …/heart_fragility
 Damage to the Heart and chest area is almost always fatal.
+## …/possession
+
+Taking advantage of the same mechanism the Serpent uses to house itself in Somas, [[vespers|Vespers]] can take control of a dead Soma's body from within. The [[vespers|Vesper]] retains their complete individuality while within the Soma, and can access their memories and even their [[vectors|Vector]] if the Soma was a Vexer. Possessions can be easily recognised by certain anatomical features of the [[vespers|Vesper]] manifesting through and warping the Soma's anatomy.
 # .vexers
 <div class="bestiary-divider"></div>
 
@@ -54,7 +57,7 @@ Soma mutations are a method by which the Serpent can bypass the Heart's flaws, a
 
 A mutation is triggered when the Serpent manages to take full control of a Soma. The most common occurrence of this happening is when a Soma 'partially' dies, or dies without their Heart fully shattering, which, if the Serpent has enough influence, can force it to reform and bring the Soma back to life.
 
-In some cases, mutations can be forcefully triggered on a living Soma, such as by other mutated Somas. If a Soma is killed by Violence Against Art, they cannot mutate.
+In some cases, mutations can be forcefully triggered on a living Soma, such as by other mutated Somas. If a Soma is killed by Violence Against Art or is possessed by a [[vespers|Vesper]], they cannot mutate.
 ## …/progression
 
 Biologically, the Soma's cells will begin forming organic structures inside the Shell, including functional, albeit awful-tasting [[blood]]. This process will start with the Heart's outer structure and use the Shell as a scaffold, progressing until the Soma's entire body turns organic, becoming a visual match to [[humans]]. Physical mutations cannot be slowed down.

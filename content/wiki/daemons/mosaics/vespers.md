@@ -33,6 +33,8 @@ They can use surrounding light sources for transport. This restricts their direc
 Vespers can use strong electric currents as a means of transport, able to use cables or electric arcs to transpose their entire bodies. 
 ## …/electronic_manipulation
 They can inhabit electronic devices as long as they have a current actively running through them, and can even alter the currents in such a way they can control the device from inside.
+## …/possession
+Taking advantage of the same mechanism the Serpent uses to house itself in [[somas|Somas]], Vespers can take control of a dead [[somas|Soma]]'s body from within. The Vesper retains their complete individuality while within the [[somas|Soma]], and can access their memories and even their [[vectors|Vector]] if the [[somas|Soma]] was a [[somas|Vexer]]. Possessions can be easily recognised by certain anatomical features of the Vesper manifesting through and warping the [[somas|Soma]]'s anatomy.
 ## …/[[vectors]]
 
 [[vectors|Vectors]] are powers native to Vespers, allowing them to alter the behaviour of their cells and granting them various abilities.

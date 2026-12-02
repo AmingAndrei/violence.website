@@ -27,7 +27,21 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
       <span class="timeline__perf"></span>
     </span>
   </a>
-  
+
+ 
+ <a class="timeline__item timeline__item--film" href="/wiki/timeline/faelinars_disappearance" style="--y: 100">
+    <span class="timeline__node"></span>
+    <span class="timeline__film">
+      <span class="timeline__perf"></span>
+      <span class="timeline__frame" style="background-image:url('/assets/placeholder.gif');"></span>
+      <span class="timeline__caption">
+        <span class="timeline__date">~5900 AAV~</span>
+        <span class="timeline__name">FAELINAR'S DISSAPEARANCE</span>
+      </span>
+      <span class="timeline__perf"></span>
+    </span>
+  </a>
+
   <div class="timeline__item timeline__item--break" style="--y: 4000">
     <span class="timeline__node"></span>
     <span class="timeline__label">
