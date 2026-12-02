@@ -21,7 +21,7 @@ Relocation cages are specialised enclosures used by [[ultraviolet|Ultraviolet]] 
 # .design
 <div class="bestiary-divider"></div>
 
-Relocation cages come in all different sizes, depending on the threat. Their walls are ~10 cm thick and constructed from a high density, high melting point metal alloy. The upper regions of the cage have vents to allow for air circulation. Each is equipped with a terminal near the gate.
+Relocation cages come in all different sizes, depending on the threat. Their walls are a few centimetres thick and constructed from a high density, high-melting-point alloy. The upper regions of the cage have vents to allow for air circulation. Each is equipped with a terminal near the gate.
 # .specs
 <div class="bestiary-divider"></div>
 

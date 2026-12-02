@@ -22,4 +22,4 @@ The Harness is a series of magnetic pads and rails sewn directly into Jacques' c
 # .specs
 <div class="bestiary-divider"></div>
 
-The Harness uses strong magnetic fields to counter Velos' weight while he's in his low-energy state, letting him levitate a few centimetres off Jacques' back. The rails let Velos quickly construct various weapons and deliver them directly into, and retrieve them from, Jacques' hands.
+The Harness uses strong magnetic fields to counter Velos' weight while he's in his low-energy state, letting him levitate a few millimetres off Jacques' back. The rails let Velos quickly construct various weapons and deliver them directly into, and retrieve them from, Jacques' hands.

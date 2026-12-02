@@ -88,7 +88,7 @@ tags:
 <p>A giant, crystalline sword pierced the Wyrm’s body. Then another. Then three more. In no time, every nook and cranny of its body was skewered by a wave of flying swords. Its remains fell like stone dregs between the blades, landing as a cloud of red dust. Velos had already leapt to meet the Wyrm head-on, and so landed back down, frozen, covered in dust.</p>
 <p>From the corner of his eye, Jacques saw a person approaching. A mechanical being: his skin a clean, polished white metal; his eyes large, yellow screens; his hair unremarkable, but obviously taken care of, each strand a shiny silver. He wore a coat similar to Jacques’, but they were nowhere close. This was obviously a person of high status, even if his movements didn’t portray that. The Soma seemed unsure of how to carry himself, an awkwardness pouring from him, only drowned out by the way his mere presence lit up any room.</p>
 <p>Lorand Aorello, Captain of the Swordsman’s Division of Ultraviolet, and the Swordsman himself.</p>
-<blockquote class="right Soma"><p>“H-hey, Jacques! Velos! How are—How are you doing?”</p></blockquote>
+<blockquote class="right Soma"><p>“Jacques! Velos! Hope I’m not too late! I—How are you guys doing?“</p></blockquote>
 <p>The civilians, watching and hiding from the side-lines, gathered around him, chanting his name.</p></div></div><br>
 <div style="display:flex;justify-content:space-between;align-items:center;margin:3rem 0 1rem;">
 
