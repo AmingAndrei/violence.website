@@ -23,7 +23,7 @@ Grotesques are smaller, having a stockier build, reaching ~7 m. Their features a
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Both Gargouilles and Grotesques are mostly sedentary creatures. Their lifestyle involves entering long periods of brumation, resuming activity when the right conditions are met. Their hides can often become weathered from these long periods, and other lifeforms such as algae or moss can develop with ease.
+Both Gargouilles and Grotesques are mostly sedentary creatures. Their lifestyle involves entering long periods similar to brumation, resuming activity when the right conditions are met. Their hides can often become weathered from these long periods, and other lifeforms such as algae or moss can develop with ease.
 
 Gargouilles will spend most of their lifetime solitary, guarding fixed territories their entire lives, attacking any creature that may appear as a threat and guarding those that it deems part of its territory. Grotesques form large colonies, living in underground cave systems. This is because compared to the hide of a Gargouille, a Grotesque hide is thicker, dries out faster and thus requires a much higher ambient humidity, without which it would turn brittle and cause painful gashes.
 # .abilities
@@ -59,7 +59,7 @@ Grotesques lack the throat sac and all adaptations relating to it. They are inca
 # .reproduction
 <div class="bestiary-divider"></div>
 
-Gargouilles reproduce sexually. They don't have fixed mating seasons, instead relying on the weather, preferring rain. Gargouilles display lekking behaviour, with Grotesques selecting based on overall size and fitness. Gargouilles will then help with expansion of the cave and with bringing food to their Grotesque mates, leaving after the young hatch. Grotesques lay 1-2 eggs/clutch. As a side effect of the brumation, the average Gargouille life span is ~300 years.
+Gargouilles reproduce sexually. They don't have fixed mating seasons, instead relying on the weather, preferring rain. Gargouilles display lekking behaviour, with Grotesques selecting based on overall size and fitness. Gargouilles will then help with expansion of the cave and with bringing food to their Grotesque mates, leaving after the young hatch. Grotesques lay 1-2 eggs/clutch. As a side effect of the brumation-like state, the average Gargouille life span is ~300 years.
 # .diet
 <div class="bestiary-divider"></div>
 

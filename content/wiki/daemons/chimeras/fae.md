@@ -24,7 +24,7 @@ Fae are sapient, and highly social, forming large, highly industrialised cities 
 
 ## …/[[pyrokinesis]]
 
-Fae have the greatest mastery of [[pyrokinesis|Pyrokinesis]] of all [[chimeras]]. Whenever using [[pyrokinesis|Pyrokinesis]], a Fae's hair will begin burning, although this doesn't damage it.
+Fae have the greatest mastery of [[pyrokinesis|Pyrokinesis]] of all [[chimeras|Chimeras]]. Whenever using [[pyrokinesis|Pyrokinesis]], a Fae's hair will begin burning, although this doesn't damage it.
 # .weaknesses
 <div class="bestiary-divider"></div>
 
