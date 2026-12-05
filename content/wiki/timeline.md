@@ -21,7 +21,7 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
       <span class="timeline__perf"></span>
       <span class="timeline__frame" style="background-image:url('/assets/placeholder.gif');"></span>
       <span class="timeline__caption">
-        <span class="timeline__date">10.03.~6000 AAV~</span>
+        <span class="timeline__date">10.03.~5000 AAV~</span>
         <span class="timeline__name">VIOLENCE AGAINST SELF</span>
       </span>
       <span class="timeline__perf"></span>
@@ -35,7 +35,7 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
       <span class="timeline__perf"></span>
       <span class="timeline__frame" style="background-image:url('/assets/placeholder.gif');"></span>
       <span class="timeline__caption">
-        <span class="timeline__date">~5900 AAV~</span>
+        <span class="timeline__date">~4900 AAV~</span>
         <span class="timeline__name">FAELINAR'S DISSAPEARANCE</span>
       </span>
       <span class="timeline__perf"></span>

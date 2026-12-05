@@ -70,4 +70,4 @@ Citizens are afforded broad civil liberties, including freedom of speech and ass
 - Most material extraction sites in the [[flipside|FLIPSIDE]], run by hired [[ultraviolet|Ultraviolet]] Operators;
 - [[signal_stations|Signal Stations]], partial ownership with [[ultraviolet|Ultraviolet]];
 - [[Absolutes]]:
-	- [[nightmare_shackles|Nightmare Shackle]] (Green), used to bind Violence Against God inside the [[Sarcophagus]].
+	- [[nightmare_shackles|Nightmare Shackle]] (Green), used to bind Violence Against God inside the [[sarcophagus|Sarcophagus]].

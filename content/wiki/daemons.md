@@ -36,32 +36,32 @@ Daemons are grouped into low Daemons and high Daemons, based on abilities and co
 <div class="row">
   <a class="spine spine--inanimals" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.INANIMALS</span>
+    <span class="spine__title">.████</span>
     <span class="spine__base"></span>
   </a>
   <a class="spine spine--sirens" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.SIRENS</span>
+    <span class="spine__title">.████</span>
     <span class="spine__base"></span>
   </a>
   <a class="spine spine--empusas" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.EMPUSAS</span>
+    <span class="spine__title">.████</span>
     <span class="spine__base"></span>
   </a>
   <a class="spine spine--aquilas" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.AQUILAS</span>
+    <span class="spine__title">.████</span>
     <span class="spine__base"></span>
   </a>
   <a class="spine spine--leviathans" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.LEVIATHANS</span>
+    <span class="spine__title">.████</span>
     <span class="spine__base"></span>
   </a>
   <a class="spine spine--kaiju" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.KAIJU</span>
+    <span class="spine__title">.████</span>
     <span class="spine__base"></span>
   </a>
 </div>

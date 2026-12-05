@@ -38,7 +38,7 @@ Whenever the city requires additional infrastructure, its projection radius can 
 City Zero is equipped with an extremely efficient air-filtration system. A network of pumps extracts the [[toxin]] from the surrounding air, filters it, and temporarily stores it within the city's [[foundation]] before pumping clean air onto the streets. The system is so effective that citizens can walk outside completely safely while within the city's borders.
 ## …/barrier
 
-The city and its surrounding area are permanently covered by a barrier maintained by the Serpent. Its purpose is to prevent Violence Against Art from physically approaching the city and to keep Violence Against God concealed within the [[Sarcophagus]]. Should Violence Against Art somehow manage to pass through it, the barrier would prevent him from using his powers. As a side effect, it also prevents the [[black_knight_satellite|Black Knight Satellite]] from projecting onto the area.
+The city and its surrounding area are permanently covered by a barrier maintained by the Serpent. Its purpose is to prevent Violence Against Art from physically approaching the city and to keep Violence Against God concealed within the [[sarcophagus|Sarcophagus]]. Should Violence Against Art somehow manage to pass through it, the barrier would cripple him. As a side effect, it also prevents the [[black_knight_satellite|Black Knight Satellite]] from projecting onto the area.
 ## …/energy_production
 
-All of City Zero's energy is produced by the [[Sarcophagus]]. Should it fail, the air-filtration system and expansion system would cease functioning immediately, and any damage sustained by the city would become permanent.
+All of City Zero's energy is produced by the [[sarcophagus|Sarcophagus]]. Should it fail, the air-filtration system and expansion system would cease functioning immediately, and any damage sustained by the city would become permanent.

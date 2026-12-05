@@ -14,7 +14,7 @@ aliases:
 # .design
 <div class="bestiary-divider"></div>
 
-The foundation is a 2 km deep abyss beneath [[city_zero|City Zero]], held up by numerous support pillars, physically appearing to be made of reinforced concrete. Parts of the [[spine|Spine]]'s support system extend through the foundation's roof, resembling roots. Reaching the floor requires several lift rides. Beneath the foundation is the [[Sarcophagus]].
+The foundation is a 2 km deep abyss beneath [[city_zero|City Zero]], held up by numerous support pillars, physically appearing to be made of reinforced concrete. Parts of the [[spine|Spine]]'s support system extend through the foundation's roof, resembling roots. Reaching the floor requires several lift rides. Beneath the foundation is the [[sarcophagus|Sarcophagus]].
 
 # .function
 <div class="bestiary-divider"></div>

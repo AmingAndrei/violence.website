@@ -27,4 +27,4 @@ Created during the [[violence_against_self|Violence Against Self]], the Nightmar
 
 The chains will counter any attempt at breaking them by redirecting the energy into reinforcing themselves, shown through glowing in their respective colour, meaning struggle will only make them harder to break. They will keep the target in a form of virtual immortality and conscious suspended animation.
 
-Currently, the Green Nightmare Shackle is in the [[pale|Pale]]'s possession, used to bind Violence Against God inside the [[Sarcophagus]]. 
+Currently, the Green Nightmare Shackle is in the [[pale|Pale]]'s possession, used to bind Violence Against God inside the [[sarcophagus|Sarcophagus]]. 

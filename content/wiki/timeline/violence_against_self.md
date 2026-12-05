@@ -14,7 +14,7 @@ aliases:
   <span class="timeline-image__perf"></span>
 </div>
 
-The Violence Against Self (10.03.~6000 [[timeline|AAV]]) was the event that birthed the [[supreme_acts_of_violence|Supreme Acts of Violence]].
+The Violence Against Self (10.03.~5000 [[timeline|AAV]]) was the event that birthed the [[supreme_acts_of_violence|Supreme Acts of Violence]].
 
 The exact details were lost to time, but it is known to have revolved around a conflict between Adam, the First [[revolutions|Revolution]], and Minos, leader of the [[angels|Angels]].
 

@@ -38,7 +38,7 @@ Steel Sharks have extremely developed senses, capable of pinpoint precision echo
 Steel Sharks can become completely silent, which combined with their dexterity and speed, allows them to easily infiltrate locations without being noticed.
 ## …/durability
 
-Steel Sharks are absurdly durable. The metal their cells are composed of is harder than tungsten carbide, has a melting point of ~5,000 °C, is self-sharpening, self-healing, is completely chemically inert, blocks radiation, and all while having a density similar to silver. 
+Steel Sharks are absurdly durable. The metal their cells are composed of is harder than tungsten carbide, has a melting point of ~5,000 °C, is self-sharpening, self-healing, magneto-adaptive, is completely chemically inert, blocks radiation, and all while having a density similar to silver. 
 ## …/object_storage
 
 Steel Sharks can absorb medium to small objects and devices. Once they make direct contact with said device or object, the cells and mechanical structure of the Steel Shark will disassemble it into its smallest possible components, storing them in its body. These components can then be rebuilt on command, recreating the object perfectly. This extends to all sorts of trinkets, and they can even combine some of the stored objects into different ones during reassembly, which they can effortlessly split back again.
