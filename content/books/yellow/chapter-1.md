@@ -10,11 +10,11 @@ comments: "true"
 ---
 
  <br><a href="/books/yellow" class="nav-button">← CHAPTERS</a>
- <div style="display:flex;justify-content:space-between;align-items:center;margin:3rem 0 1rem;">
+<div class="nav-buttons">
 
-<a></a>
+  <a></a>
 
-<a href="/books/yellow/chapter-2" class="nav-button"> 2 <span>// </span>Save Yourself → </a>
+  <a href="/books/yellow/chapter-2" class="nav-button">2 <span style="color:inherit;">// </span>Save Yourself →</a>
 
 </div>
 <div class="chapter-outer">
@@ -83,11 +83,11 @@ comments: "true"
 <blockquote class="left"><p>“Your turn.”</p></blockquote>
 <p>…before thrusting it directly into his chest, using his own weight to drive it as deep as he could. The blood pooling in his torso rushed into the weapon’s frame. And it enjoyed that.</p>
 <p>The axe’s engine roared to life, throttling uncontrollably. Its chassis snapped and slid and melted into place, rearranging its frame into something else entirely, dragging itself through Jacques and out the other side, a mass of crooked and misshaped metal, and a single mechanical arm crawling its way out.</p></div></div>
-<div style="display:flex;justify-content:space-between;align-items:center;margin:3rem 0 1rem;">
+<div class="nav-buttons">
 
-<a></a>
+  <a></a>
 
-<a href="/books/yellow/chapter-2" class="nav-button"> 2 <span>// </span>Save Yourself → </a>
+  <a href="/books/yellow/chapter-2" class="nav-button">2 <span style="color:inherit;">// </span>Save Yourself →</a>
 
 </div>
 <style>#workskin .Steelshark, #workskin .Steelshark p { font-weight: 400; font-style: normal; color: #818589; letter-spacing: 0.4px; font-family: "Nova Cut", system-ui; } #workskin .Soma, #workskin .Soma p { color: #FFDE21; letter-spacing: 0.5px; font-family: "Share Tech", sans-serif; } #workskin .Vesper, #workskin .Vesper p { color: #FD3DB5; letter-spacing: 0.5px; font-family: "Share Tech", sans-serif; } #workskin .Vulture, #workskin .Vulture p { color: #FD3DB5; text-shadow: 1px 1px 0 #FFDE21; letter-spacing: 0.5px; font-family: "Share Tech", sans-serif; } #workskin .Signe, #workskin .Signe p { letter-spacing: 0.5px; font-family: "Share Tech", sans-serif; } #workskin .Maniac, #workskin .Maniac p { color: #00FFFF; letter-spacing: 0.5px; font-family: "Share Tech", sans-serif; } #workskin .left, #workskin .right { display: block; max-width: 100%; padding: 4px 12px; margin: 10px 0; line-height: 2; margin-block-start: 0; margin-block-end: 0; margin-inline-start: 0; margin-inline-end: 0; --secondary: #ffffff; color: var(--secondary); @media (max-width: 768px) { line-height: 1.7; padding: 2px 8px; } } #workskin .left { margin-right: auto; } #workskin .right { text-align: right; } #workskin details.translate { display: inline; summary { display: inline; list-style: none; cursor: pointer; text-decoration: underline dotted; &::-webkit-details-marker, &::marker { display: none; } } } #workskin .scene-title { text-align: center; font-size: 1.8rem; margin: 1em 0 1em; } #workskin .parallel { display: flex; margin: 1em 0; } #workskin .parallel .col { flex: 1 1 0; min-width: 0; padding: 0 1em; } #workskin .parallel .col:first-child { padding-left: 0; } #workskin .parallel .col:last-child { padding-right: 0; border-left: 1px solid; }</style>

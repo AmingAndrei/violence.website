@@ -258,6 +258,20 @@ article td {
 }
 
 // ─── Nav Buttons ──────────────────────────────────────────────────────────────
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 3rem 0 1rem;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin: 1.5rem 0 0.5rem;
+  }
+}
+
 .nav-button {
   display: inline-block;
   border: 3px solid #444;
@@ -275,6 +289,7 @@ article td {
   @media (max-width: 768px) {
     padding: 8px 14px !important;
     font-size: 0.9rem;
+    text-align: center;
   }
 }
 
