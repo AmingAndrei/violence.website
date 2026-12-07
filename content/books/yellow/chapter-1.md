@@ -6,6 +6,7 @@ tags:
   - yellow
 description: "VIOLENCE // YELLOW: Chapter 1"
 socialImage: https://violence-project.com/assets/book_covers/yellow_thumbnail.png
+comments: "true"
 ---
 
  <br><a href="/books/yellow" class="nav-button">← CHAPTERS</a>

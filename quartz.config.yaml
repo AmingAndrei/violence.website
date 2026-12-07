@@ -173,13 +173,19 @@ plugins:
       position: beforeBody
       priority: 5
       condition: not-index
-  - source: github:quartz-community/comments
-    enabled: false
+  - source: "@quartz-community/comments"
+    enabled: true
     options:
       provider: giscus
-      options: {}
+      options:
+        repo: AmingAndrei/violence.website
+        repoId: R_kgDOOoSong
+        category: Announcements
+        categoryId: DIC_kwDOOoSons4DM42c
+        lang: en
     layout:
       position: afterBody
+      condition: comments-enabled
       priority: 10
   - source: github:quartz-community/footer
     enabled: false
