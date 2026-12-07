@@ -184,6 +184,9 @@ plugins:
         category: Announcements
         categoryId: DIC_kwDOOoSons4DM42c
         lang: en
+        themeUrl: "https://violence-project.com/static/giscus"
+        lightTheme: light
+        darkTheme: dark
     layout:
       position: afterBody
       priority: 10
