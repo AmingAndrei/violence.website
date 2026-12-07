@@ -266,8 +266,8 @@ article td {
 
   @media (max-width: 768px) {
     flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
+    align-items: flex-start;
+    gap: 2px;
     margin: 1.5rem 0 0.5rem;
   }
 }
@@ -286,13 +286,15 @@ article td {
     border-color: #fff;
   }
 
+  &--next {
+    margin-left: auto;
+  }
+
   @media (max-width: 768px) {
     padding: 8px 14px !important;
     font-size: 0.9rem;
-    text-align: center;
   }
 }
-
 // ─── Book Grid & Covers ───────────────────────────────────────────────────────
 .book-grid {
   display: grid;
