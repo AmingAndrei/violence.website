@@ -2,6 +2,8 @@
 title: HOME
 tags:
   - homepage
+description: "VIOLENCE is a horror science-fantasy multimedia series and worldbuilding project created by Andrei “Aming” Cristian. Viewer discretion is advised: the series contains explicit gore, blood, and violence."
+socialImage: "https://violence-project.com/assets/logo.png"
 ---
 <br><img src="/assets/logo.png" alt="Logo" class="site-logo" />
 

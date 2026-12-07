@@ -5,6 +5,8 @@ tags:
   - dimension
 aliases:
   - Sol
+description: "The home world of humanity."
+socialImage: "https://violence-project.com/assets/icons/sol.svg"
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
 <br><br>

@@ -3,6 +3,7 @@ title: WIKI
 tags:
   - homepage
   - wiki
+description: "test"
 ---
 <br><a href="/" class="nav-button">← HOME</a>
 <br><br>
