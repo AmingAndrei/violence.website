@@ -177,6 +177,7 @@ plugins:
     enabled: true
     options:
       provider: giscus
+      optIn: true
       options:
         repo: AmingAndrei/violence.website
         repoId: R_kgDOOoSong
@@ -185,7 +186,6 @@ plugins:
         lang: en
     layout:
       position: afterBody
-      condition: comments-enabled
       priority: 10
   - source: github:quartz-community/footer
     enabled: false
