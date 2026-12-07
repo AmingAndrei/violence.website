@@ -92,9 +92,6 @@ plugins:
   - source: github:quartz-community/citations
     enabled: false
     order: 85
-  - source: github:quartz-community/hard-line-breaks
-    enabled: false
-    order: 90
   - source: github:quartz-community/ox-hugo
     enabled: false
     order: 91
@@ -233,13 +230,6 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
-  - source: ./quartz-logo
-    enabled: true
-    options: {}
-    order: 50
-    layout:
-      position: left
-      priority: 5
 layout:
   groups:
     toolbar:
@@ -251,26 +241,21 @@ layout:
   byPageType:
     "404":
       positions:
-        beforeBody:
-          - Component.CRTEffect
+        beforeBody: []
         left: []
         right: []
     content:
       positions:
         beforeBody: []
     folder:
-      exclude:
-        - reader-mode
+      exclude: []
       positions:
-        beforeBody:
-          - Component.CRTEffect
+        beforeBody: []
         right: []
     tag:
-      exclude:
-        - reader-mode
+      exclude: []
       positions:
-        beforeBody:
-          - Component.CRTEffect
+        beforeBody: []
         right: []
     canvas: {}
     bases: {}

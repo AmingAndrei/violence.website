@@ -109,12 +109,6 @@
       "commit": "79944549b3ffffb2bbf3b45e7cf0edcabd6c0bc4",
       "installedAt": "2026-12-07T07:28:03.667Z"
     },
-    "hard-line-breaks": {
-      "source": "github:quartz-community/hard-line-breaks",
-      "resolved": "https://github.com/quartz-community/hard-line-breaks.git",
-      "commit": "fa1e28fbd6e2a88cbe0e49cf1c41ecfa398e3ded",
-      "installedAt": "2026-12-07T07:28:03.700Z"
-    },
     "latex": {
       "source": "github:quartz-community/latex",
       "resolved": "https://github.com/quartz-community/latex.git",
@@ -156,12 +150,6 @@
       "resolved": "https://github.com/quartz-community/page-title.git",
       "commit": "29d14ce736e9ba09a322fc6179cd532d9c14b2ae",
       "installedAt": "2026-12-07T07:28:03.768Z"
-    },
-    "quartz-logo": {
-      "source": "./quartz-logo",
-      "resolved": "C:\\Users\\Aming\\Documents\\violence.website\\quartz\\quartz-logo",
-      "commit": "local",
-      "installedAt": "2026-12-07T07:43:02.467Z"
     },
     "quartz-themes": {
       "source": {

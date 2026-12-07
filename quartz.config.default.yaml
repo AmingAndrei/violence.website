@@ -265,13 +265,11 @@ layout:
         right: []
     content: {}
     folder:
-      exclude:
-        - reader-mode
+      exclude: []
       positions:
         right: []
     tag:
-      exclude:
-        - reader-mode
+      exclude: []
       positions:
         right: []
     canvas: {}
