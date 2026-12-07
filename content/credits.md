@@ -3,6 +3,8 @@ title: CREDITS
 tags:
   - homepage
   - credits
+description: "Those who made VIOLENCE what it is."
+socialImage: https://violence-project.com/assets/logo_icon.png
 ---
 <br><a href="/" class="nav-button">← HOME</a>
 <br><div class="credits-entry">

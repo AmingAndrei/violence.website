@@ -3,7 +3,8 @@ title: WIKI
 tags:
   - homepage
   - wiki
-description: "test"
+description: "The Official VIOLENCE Wiki."
+socialImage: https://violence-project.com/assets/logo_icon.png
 ---
 <br><a href="/" class="nav-button">← HOME</a>
 <div class="seam">

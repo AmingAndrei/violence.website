@@ -5,6 +5,8 @@ cssclasses:
 tags:
   - yellow
   - books
+description: "When a half-human Operator and his Devil partner are tasked with protecting a seemingly innocuous girl, they find themselves targets of a conspiracy that insists her death is the only thing preventing catastrophe."
+socialImage: https://violence-project.com/assets/book_covers/yellow_thumbnail.png
 ---
  <br><a href="/books" class="nav-button">← BOOKS</a>
 

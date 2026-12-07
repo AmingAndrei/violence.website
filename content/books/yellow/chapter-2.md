@@ -4,6 +4,8 @@ cssclasses:
   - yellow
 tags:
   - yellow
+description: "VIOLENCE // YELLOW: Chapter 2"
+socialImage: https://violence-project.com/assets/book_covers/yellow_thumbnail.png
 ---
 <br><a href="/books/yellow" class="nav-button">← CHAPTERS</a>
 <div style="display:flex;justify-content:space-between;align-items:center;margin:3rem 0 1rem;">
