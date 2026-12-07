@@ -185,8 +185,8 @@ plugins:
         categoryId: DIC_kwDOOoSons4DM42c
         lang: en
         themeUrl: "https://violence-project.com/static/giscus"
-        lightTheme: light
-        darkTheme: dark
+        lightTheme: violence
+        darkTheme: violence
     layout:
       position: afterBody
       priority: 10
