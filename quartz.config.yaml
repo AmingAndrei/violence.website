@@ -183,10 +183,13 @@ plugins:
         repoId: R_kgDOOoSong
         category: Announcements
         categoryId: DIC_kwDOOoSons4DM42c
+        mapping: pathname
+        strict: true
+        inputPosition: top
         lang: en
-        themeUrl: "https://violence-project.com/static/giscus"
-        lightTheme: violence
-        darkTheme: violence
+        themeUrl: "https://giscus.app/themes"
+        lightTheme: dark_high_contrast
+        darkTheme: dark_high_contrast
     layout:
       position: afterBody
       priority: 10
