@@ -5,7 +5,8 @@ tags:
   - wiki
 aliases:
 ---
-<br><a href="/wiki" class="nav-button">← WIKI</a><br><br>
+<br><a href="/wiki" class="nav-button">← WIKI</a>
+<br>
 <div class="absolutes-grid">
 
 <a class="absolutes-card" href="/wiki/technology/radio_computer_network">

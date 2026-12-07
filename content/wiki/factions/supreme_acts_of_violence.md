@@ -7,8 +7,7 @@ aliases:
   - Supreme Acts
 ---
 <br><a href="/wiki/factions" class="nav-button">← FACTIONS</a>
-<br><br>
-
+<br>
 <div class="material-image">
   <div class="material-image__frame">
     <span class="material-image__corner material-image__corner--tl"></span>

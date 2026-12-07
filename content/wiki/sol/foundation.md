@@ -6,8 +6,7 @@ aliases:
   - foundation
 ---
 <br><a href="/wiki/sol" class="nav-button">← SOL</a>
-<br><br>
-
+<br>
 <div class="ruler-image"> <img src="/assets/placeholder_wide.gif" alt="Foundation"/> </div>
 
 [[city_zero|City Zero]]'s foundation is a gigantic cavern located directly underneath the city.

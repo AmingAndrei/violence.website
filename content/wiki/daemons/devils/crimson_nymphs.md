@@ -7,8 +7,7 @@ aliases:
   - Crimson Nymph
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="CRIMSON NYMPH" /> </div>
 
 Crimson Nymphs (_Diavolos haemophyta_) are a type of plant [[devils|Devil]].

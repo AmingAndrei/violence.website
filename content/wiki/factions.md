@@ -5,8 +5,7 @@ tags:
   - factions
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
-<br><br>
-<div class="factions-grid--trio factions-grid--trio--labels-visible">
+<br><div class="factions-grid--trio factions-grid--trio--labels-visible">
 
 <svg class="factions-grid--trio__lines" viewBox="0 0 100 86.6" preserveAspectRatio="none">
   <polygon points="50,8.66 10,77.94 90,77.94"></polygon>

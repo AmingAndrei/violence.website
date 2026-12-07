@@ -7,8 +7,7 @@ aliases:
   - Clutch Beetle
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="CLUTCH BEETLES" /> </div>
 
 Clutch Beetles (_Diavolos ultraforma_) are a type of insectoid [[devils|Devil]].

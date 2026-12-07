@@ -7,8 +7,7 @@ aliases:
   - Kirlian Mimic
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="KIRLIAN MIMIC" /> </div>
 
 Kirlian Mimics (_Diavolos simulacrum_) are a type of copycat [[devils|Devil]].

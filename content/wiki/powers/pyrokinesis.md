@@ -7,8 +7,7 @@ aliases:
   - Pyrokinetic
 ---
 <br><a href="/wiki/powers" class="nav-button">← POWERS</a>
-<br><br>
-
+<br>
 <div class="power-image">
   <img src="/assets/placeholder_powers.svg" alt="Pyrokinesis"/>
 </div>

@@ -6,8 +6,7 @@ aliases:
   - Violence Against Self
 ---
 <br><a href="/wiki/timeline" class="nav-button">← TIMELINE</a>
-<br><br>
-
+<br>
 <div class="timeline-image">
   <span class="timeline-image__perf"></span>
   <img src="/assets/placeholder.gif" alt="Violence Against Self"/>

@@ -7,7 +7,7 @@ aliases:
   - Cipactli
 ---
 <br><a href="/wiki/daemons/chimeras" class="nav-button">← CHIMERAS</a>
-<br><br>
+<br>
 
 <div class="bestiary-image--chimera"> <img src="/assets/placeholder.gif" alt="CIPACTLI" /> </div>
 

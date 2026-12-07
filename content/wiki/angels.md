@@ -8,7 +8,7 @@ aliases:
   - Angel
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
-<br><br>
+<br>
 
 <div class="bestiary-image--angel"> <img src="/assets/placeholder.gif" alt="ANGEL" /> </div>
 

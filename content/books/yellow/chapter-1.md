@@ -7,8 +7,7 @@ tags:
 ---
 
  <br><a href="/books/yellow" class="nav-button">← CHAPTERS</a>
-<br>
-<div style="display:flex;justify-content:space-between;align-items:center;margin:3rem 0 1rem;">
+ <div style="display:flex;justify-content:space-between;align-items:center;margin:3rem 0 1rem;">
 
 <a></a>
 

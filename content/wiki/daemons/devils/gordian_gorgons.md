@@ -7,8 +7,7 @@ aliases:
   - Gordian Gorgon
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="GORDIAN GORGON" /> </div>
 
 Gordian Gorgons (_Diavolos chordae_) are a type of parasitic [[devils|Devil]].

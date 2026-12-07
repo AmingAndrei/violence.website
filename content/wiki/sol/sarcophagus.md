@@ -6,8 +6,7 @@ aliases:
   - Sarcophagus
 ---
 <br><a href="/wiki/sol" class="nav-button">← SOL</a>
-<br><br>
-
+<br>
 <div class="ruler-image"> <img src="/assets/placeholder_wide.gif" alt="Sarcophagus"/> </div>
 
 The Sarcophagus is Violence Against God's prison and the main energy source of [[city_zero|City Zero]].

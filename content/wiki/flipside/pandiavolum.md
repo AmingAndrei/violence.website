@@ -6,8 +6,7 @@ aliases:
   - Pandiavolum
 ---
 <br><a href="/wiki/flipside" class="nav-button">← FLIPSIDE</a>
-<br><br>
-
+<br>
 <div class="ruler-image"> <img src="/assets/placeholder_wide.gif" alt="Pandiavolum"/> </div>
 
 Pandiavolum is the capital of the [[flipside|FLIPSIDE]] and the city of [[devils|Devils]]. It is the seat of power for the [[supreme_acts_of_violence|Supreme Acts of Violence]] and the place with the highest [[anima|Anima]] resonance across both dimensions.

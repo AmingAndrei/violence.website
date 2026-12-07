@@ -11,8 +11,7 @@ aliases:
   - humanity
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--angel"> <img src="/assets/placeholder.gif" alt="HUMAN" /> </div>
 
 Humans (_Homo sapiens_) are the sapient, dominant type on [[sol]].
@@ -41,7 +40,7 @@ The full reproduction table is:
 | [[hybrids\|Hybrid]] | Half-breed          | [[humans\|Human]]   |
 | Half-breed          | Half-breed          | [[humans\|Human]]   |
 | [[fae\|Fae]]        | Half-breed          | Half-breed          |
-<br><br>
+
   <a href="/wiki/humans/revolutions" class="main-nav-card">
     <img src="/assets/icons/revolutions.svg" width="80" height="80" class="main-nav-card__icon main-nav-card__icon--invert" alt="Revolutions"/>
     <span class="main-nav-card__label">.revolutions</span>

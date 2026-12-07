@@ -7,7 +7,7 @@ aliases:
   - Circuit Titan
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
+<br>
 
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="CIRCUIT TITAN" /> </div>
 

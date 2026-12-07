@@ -6,7 +6,7 @@ tags:
 aliases:
   - curse
 ---
-<br><a href="/wiki" class="nav-button">← WIKI</a><br><br>
+<br><a href="/wiki" class="nav-button">← WIKI</a><br>
 <div class="curses-grid">
 
   <a href="/wiki/curses/sawblood" class="curses-card">

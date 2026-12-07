@@ -6,7 +6,7 @@ aliases:
   - Chromic Rot
 ---
 <br><a href="/wiki/curses" class="nav-button">← CURSES</a>
-<br><br>
+<br>
 
 <div class="curses-image">
   <span class="curses-image__hole"></span>

@@ -7,7 +7,7 @@ aliases:
   - Chimeras
   - Chimera
 ---
-<br><a href="/wiki/daemons" class="nav-button">← DAEMONS</a><br><br>
+<br><a href="/wiki/daemons" class="nav-button">← DAEMONS</a><br>
 Chimeras (_Chimaeria_ class) are a type of High [[daemons|Daemon]] whose very existence is a HERESY against the natural order of life, displaying chimeric traits and behaviours.
 
 All Chimeras are comprised of two constituents:

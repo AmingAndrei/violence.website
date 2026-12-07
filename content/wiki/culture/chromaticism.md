@@ -8,8 +8,7 @@ aliases:
   - Chromaticans
 ---
 <br><a href="/wiki/culture" class="nav-button">← CULTURE</a>
-<br><br>
-
+<br>
 <div class="material-image">
   <span class="material-image__glow"></span>
   <div class="material-image__frame">

@@ -6,8 +6,7 @@ aliases:
   - Kraterwerk
 ---
 <br><a href="/wiki/sol" class="nav-button">← SOL</a>
-<br><br>
-
+<br>
 <div class="ruler-image"> <img src="/assets/placeholder_wide.gif" alt="Kraterwerk"/> </div>
 
 Kraterwerk was a club within [[city_zero|City Zero]], owned by Radek Preda.

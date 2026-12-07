@@ -123,10 +123,6 @@
     --callout-icon: var(--callout-icon-quote);
   }
 
-<<<<<<< HEAD
-  &.is-collapsed > .callout-title > .fold-callout-icon {
-    transform: rotateZ(-90deg);
-=======
   &.is-collapsed {
     & > .callout-title > .fold-callout-icon {
       transform: rotateZ(-90deg);
@@ -152,7 +148,6 @@
         margin-top: -1rem !important;
       }
     }
->>>>>>> 92c48e9f23ed0441767dc2168c09e9af5070beab
   }
 }
 

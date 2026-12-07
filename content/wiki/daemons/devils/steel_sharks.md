@@ -7,8 +7,7 @@ aliases:
   - Steel Shark
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="STEEL SHARK" /> </div>
 
 Steel Sharks (_Diavolos diavolos_, <ruby>金属鮫<rt>スティール・シャーク</rt></ruby>) are the most dangerous and violent type of [[devils|Devil]], the kin of Violence Against Nature.

@@ -6,8 +6,7 @@ aliases:
   - Choir Cathedral
 ---
 <br><a href="/wiki/sol" class="nav-button">← SOL</a>
-<br><br>
-
+<br>
 <div class="ruler-image"> <img src="/assets/placeholder_wide.gif" alt="Spine"/> </div>
 
 The Choir Cathedral is a administrative hub of the [[chromacy|Chromacy]], located in [[city_zero|City Zero]].

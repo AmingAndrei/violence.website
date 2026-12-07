@@ -7,7 +7,6 @@ tags:
   - books
 ---
  <br><a href="/books" class="nav-button">← BOOKS</a>
-<br><br>
 
 <div class="book-image" style="border-color: rgb(255,255,0);">
   <img src="/assets/book_covers/yellow.png" alt="YELLOW" />
@@ -20,7 +19,7 @@ _1. behaviour involving physical force intended to hurt, damage, or kill someone
 _2. something really fun to do_
 
 _Ten years ago, the world ended. One city was left standing, becoming the last stronghold of humanity and its newfound allies._
-_When a half-human Operator and his Devil partner are tasked with protecting a seemingly innocuous girl, they find themselves targets of a conspiracy that insists her death is the only thing preventing catastrophe._<br><br><br>
+_When a half-human Operator and his Devil partner are tasked with protecting a seemingly innocuous girl, they find themselves targets of a conspiracy that insists her death is the only thing preventing catastrophe._<br><br>
 <div class="ch-tl-yellow">
   <a href="/books/yellow/chapter-1" onmouseover="this.querySelector('.ch-text').style.color='rgb(255,255,0)'" onmouseout="this.querySelector('.ch-text').style.color='#fff'"><div class="ch-text"><span class="ch-num">1 //</span>Easy Fight ★</div></a><br>
   <a href="/books/yellow/chapter-2" onmouseover="this.querySelector('.ch-text').style.color='rgb(255,255,0)'" onmouseout="this.querySelector('.ch-text').style.color='#fff'"><div class="ch-text"><span class="ch-num">2 //</span>Save Yourself ★</div></a><br>

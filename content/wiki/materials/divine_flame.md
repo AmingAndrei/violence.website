@@ -6,8 +6,7 @@ aliases:
   - Divine Flame
 ---
 <br><a href="/wiki/materials" class="nav-button">← MATERIALS</a>
-<br><br>
-
+<br>
 <div class="material-image">
   <span class="material-image__glow"></span>
   <div class="material-image__frame">

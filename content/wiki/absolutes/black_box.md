@@ -6,8 +6,7 @@ aliases:
   - Black Box
 ---
 <br><a href="/wiki/absolutes" class="nav-button">← ABSOLUTES</a>
-<br><br>
-
+<br>
 <div class="absolutes-image">
   <img src="/assets/placeholder.gif" alt="Black Box"/>
   <span class="absolutes-image__corner absolutes-image__corner--tl"></span>

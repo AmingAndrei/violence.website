@@ -7,8 +7,7 @@ aliases:
   - Sequence Cell
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="SEQUENCE CELLS" /> </div>
 
 Sequence Cells (_Diavolos strepitator_) are a type of obstreperous [[devils|Devil]].

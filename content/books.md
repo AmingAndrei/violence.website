@@ -5,7 +5,6 @@ tags:
   - books
 ---
 <br><a href="/" class="nav-button">← HOME</a>
-<br><br>
 <div class="book-grid">
 
 <a href="/books/yellow" class="book-cover"

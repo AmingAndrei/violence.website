@@ -5,7 +5,7 @@ tags:
   - powers
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
-<br><br>
+<br>
 <div class="power-grid">
 
   <a href="/wiki/powers/hybrids" class="power-card">

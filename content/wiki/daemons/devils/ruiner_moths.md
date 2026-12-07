@@ -7,8 +7,7 @@ aliases:
   - Ruiner Moth
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="RUINER MOTH" /> </div>
 
 Ruiner Moths (_Diavolos dragotinea_) are a type of draconic [[devils|Devil]].

@@ -7,8 +7,7 @@ aliases:
   - Signal Station
 ---
 <br><a href="/wiki/sol" class="nav-button">← SOL</a>
-<br><br>
-
+<br>
 <div class="ruler-image"> <img src="/assets/placeholder_wide.gif" alt="Signal Station"/> </div>
 
 The Signal Stations are a network of eight relay towers positioned far outside [[city_zero|City Zero]].

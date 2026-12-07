@@ -7,8 +7,7 @@ aliases:
   - Tyndall Hound
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="TYNDALL HOUND" /> </div>
 
 Tyndall Hounds (_Diavolos occultus_) are a type of canine [[devils|Devil]].

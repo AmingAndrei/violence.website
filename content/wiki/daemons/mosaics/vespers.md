@@ -7,8 +7,7 @@ aliases:
   - Vesper
 ---
  <br><a href="/wiki/daemons/mosaics" class="nav-button">← MOSAICS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--mosaic mosaic--magenta"> <img src="/assets/placeholder.gif" alt="VESPER" /> </div>
 
 Vespers (_Mosaica vespera_) are the most diverse type of [[mosaics|Mosaic]].

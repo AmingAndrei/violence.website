@@ -7,8 +7,7 @@ aliases:
   - Viewer
 ---
 <br><a href="/wiki/daemons/mosaics" class="nav-button">← MOSAICS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--mosaic mosaic--key"> <img src="/assets/placeholder.gif" alt="VIEWER" /> </div>
 
 Viewers (_Homo sapiens_) are [[mosaics]] created from [[humans]].

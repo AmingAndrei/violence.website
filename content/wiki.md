@@ -6,7 +6,6 @@ tags:
 description: "test"
 ---
 <br><a href="/" class="nav-button">← HOME</a>
-<br><br>
 <div class="seam">
 <div class="seam__title">TYPES</div>
 
@@ -35,8 +34,6 @@ description: "test"
   </a>
 
 </div>
-<br>
-
 <div class="seam seam--duo">
 <div class="seam__title">DIMENSIONS</div>
 
@@ -57,7 +54,6 @@ description: "test"
   </a>
 
 </div>
-<br>
 <div class="wiki-grid">
 
  <a href="/wiki/timeline" class="wiki-card">
@@ -101,5 +97,4 @@ description: "test"
   </a>
 
 </div>
-
 <div class="compendium-divider" aria-hidden="true"></div>

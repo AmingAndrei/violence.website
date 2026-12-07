@@ -7,8 +7,7 @@ aliases:
   - FLIPSIDE
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
-<br><br>
-
+<br>
 <div class="ruler-image"> <img src="/assets/placeholder_wide.gif" alt="FLIPSIDE"/> </div>
 
 The FLIPSIDE, also erroneously called Hell, is a parallel dimension, and home to all [[daemons|Daemons]].

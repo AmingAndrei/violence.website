@@ -9,8 +9,7 @@ description: "The home world of humanity."
 socialImage: "https://violence-project.com/assets/icons/sol.svg"
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
-<br><br>
-
+<br>
 <div class="ruler-image"> <img src="/assets/placeholder_wide.gif" alt="Sol"/> </div>
 
 Sol is the home world of [[humans|humanity]]. It is an ocean world with a circumference of ~40,000 km, and for most of history it was at least somewhat humid and covered by vegetation. It was the third planet from the Sun, with a liquid core that generated a magnetosphere. It had a dynamic atmosphere, with different seasons, completing a full revolution every 355.25 days, and an average surface temperature of 14.76 °C. It has one natural satellite, the Moon.

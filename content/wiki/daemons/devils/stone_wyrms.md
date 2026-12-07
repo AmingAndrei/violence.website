@@ -7,8 +7,7 @@ aliases:
   - Stone Wyrm
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="STONE WYRM" /> </div>
 
 Stone Wyrms (_Diavolos saxumvermis_) are a type of stone [[devils|Devil]].

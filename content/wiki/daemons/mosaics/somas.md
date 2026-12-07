@@ -9,8 +9,7 @@ aliases:
   - Vexer
 ---
 <br><a href="/wiki/daemons/mosaics" class="nav-button">← MOSAICS</a>
-<br><br>
-
+<br>
 <div class="bestiary-image--mosaic mosaic--yellow"> <img src="/assets/placeholder.gif" alt="SOMA" /> </div>
 
 Somas (_Mosaica soma_) are a type of humanoid* [[mosaics|Mosaic]].
