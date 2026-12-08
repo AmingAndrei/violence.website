@@ -17,7 +17,7 @@ socialImage: https://violence-project.com/assets/book_covers/yellow_thumbnail.pn
 _Violence /ˈvʌɪələns/:_
 _noun_
 _1. behaviour involving physical force intended to hurt, damage, or kill someone or something._
-_2. something really fun to do_
+_2. something really fun to do._
 
 _Ten years ago, the world ended. One city was left standing, becoming the last stronghold of humanity and its newfound allies._
 _When a half-human Operator and his Devil partner are tasked with protecting a seemingly innocuous girl, they find themselves targets of a conspiracy that insists her death is the only thing preventing catastrophe._<br><br><br>
