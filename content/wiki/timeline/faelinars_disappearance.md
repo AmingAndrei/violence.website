@@ -15,6 +15,6 @@ aliases:
 
 Faelinar's disappearance (~4900 [[timeline|AAV]]) was an event of massive turmoil in [[fae|Fae]] history.
 
-The disappearance involved Violence Against Nature kidnapping Faelinar, the [[fae|Fae]] Queen. Without a leader, the [[fae|Fae]] quickly entered a hundred-year civil war over the throne, ending with the establishment of the current monarchy. The [[fae_automata|Fae Automata]] that relied on Faelinar's limitless [[divine_flame|Divine Flame]] slowly shut down, forcing the future [[fae|Fae]] to produce simplistic, more fuel efficient [[fae_automata|Automata]].
+The disappearance involved Violence Against Nature kidnapping Faelinar, the [[fae|Fae]] Queen. Without a leader, the [[fae|Fae]] quickly entered a centuries-long civil war over the throne, ending with the establishment of the current monarchy. The [[fae_automata|Fae Automata]] that relied on Faelinar's limitless [[divine_flame|Divine Flame]] slowly shut down, forcing the future [[fae|Fae]] to produce simplistic, more fuel efficient [[fae_automata|Automata]].
 
 Faelinar was imprisoned inside a lantern by Violence Against Nature, deep within [[pandiavolum|Pandiavolum]]. As time went on, the events distorted into Faelinar eloping with Violence Against Nature, earning her the title of 'the Traitor Queen'.

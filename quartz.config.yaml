@@ -187,9 +187,8 @@ plugins:
         strict: true
         inputPosition: top
         lang: en
-        themeUrl: "https://giscus.app/themes"
-        lightTheme: dark_high_contrast
-        darkTheme: dark_high_contrast
+        lightTheme: dark
+        darkTheme: dark
     layout:
       position: afterBody
       priority: 10
