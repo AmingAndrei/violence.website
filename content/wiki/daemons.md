@@ -33,11 +33,6 @@ Daemons are grouped into low Daemons and high Daemons, based on abilities and co
   </div>
   <div class="compendium-divider" aria-hidden="true"></div>
 <div class="row">
-  <a class="spine spine--inanimals" href="#">
-    <span class="spine__sigil">x</span>
-    <span class="spine__title">.████</span>
-    <span class="spine__base"></span>
-  </a>
   <a class="spine spine--sirens" href="#">
     <span class="spine__sigil">x</span>
     <span class="spine__title">.████</span>
@@ -54,11 +49,6 @@ Daemons are grouped into low Daemons and high Daemons, based on abilities and co
     <span class="spine__base"></span>
   </a>
   <a class="spine spine--leviathans" href="#">
-    <span class="spine__sigil">x</span>
-    <span class="spine__title">.████</span>
-    <span class="spine__base"></span>
-  </a>
-  <a class="spine spine--kaiju" href="#">
     <span class="spine__sigil">x</span>
     <span class="spine__title">.████</span>
     <span class="spine__base"></span>

@@ -21,7 +21,7 @@ Hybrids are the result of a [[clutch_beetles|Clutch Beetle]] fusing with a verte
 
 Hybrids have increased reflexes and senses compared to their type's baseline, or even restored if missing, as a result of using the [[clutch_beetles|Clutch Beetle]]'s neural infrastructure as their own. The only sense that remains untouched is sight, as a result of it being part of the central nervous system.
 
-They also gain the [[devils|Devil]] ability to sense and be empowered by [[fear]], and their abilities scale with the local [[anima|Anima]] resonance.
+They also gain the [[devils|Devil]] ability to sense and be empowered by [[fear]], the ability to interact with the faux-hive mind of [[devils|Devils]], and their abilities scale with the local [[anima|Anima]] resonance. [[humans|Human]] hybrids, compared to other types, remain fully in control of themselves and their abilities after fusing with a [[clutch_beetles|Clutch Beetle]], as other types will become extremely aggressive and rabid.
 
 [[gordian_gorgons|Gordian Gorgons]] attempting to infect the hybrid will suffer from excruciating pain caused by a forced backlash from the [[clutch_beetles|Clutch Beetle]]'s nerves, and any eggs that may have entered the hybrid's body will die on the spot. Hybrids remain vulnerable to the [[toxin]], and they become almost entirely immune to the [[flipside|FLIPSIDE]]'s negation effect, with the only side effect being a head-splitting headache while inside the dimension.
 
@@ -42,13 +42,13 @@ Hybrids will give birth to other hybrids, if:
 
 ## …/transformation
 
-Whenever a hybrid suffers lethal, instantaneous trauma, it will trigger an emergency failsafe in the [[clutch_beetles|Clutch Beetle]], which will at all costs attempt to keep its host alive. [[jumpstarters|Jumpstarters]] can be used to safely force the failsafe to trigger. During this state, the hybrid will undergo a transformation, reflective of the [[clutch_beetles|Clutch Beetle]]'s own abilities and the host's genetic and psychological profile.
+Whenever a [[humans|human]] hybrid suffers lethal, instantaneous trauma, it will trigger an emergency failsafe in the [[clutch_beetles|Clutch Beetle]], which will at all costs attempt to keep its host alive. [[jumpstarters|Jumpstarters]] can be used to safely force the failsafe to trigger. During this state, the hybrid will undergo a transformation, reflective of the [[clutch_beetles|Clutch Beetle]]'s own abilities and the host's genetic and psychological profile. Hybrids of other types will transform based on aggression and will appear similar to each other.
 
 Generally, these transformations will fall into three categories:
 
 |          |                                                                                                                                                                                                                                                                                                                                |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Umbra    | The hybrid's entire body will undergo a transformation, forming a sort of suit around their body, which they feel and control as part of their anatomy.                                                                                                                                                                        |
+| Umbra    | The hybrid's entire body will undergo a transformation, forming a sort of suit around their body, which they feel as part of their anatomy.                                                                                                                                                                                    |
 | Penumbra | Only certain body parts will transform, leaving the rest of the hybrid's body as is, usually being more precise compared to other types. The most common type.                                                                                                                                                                 |
 | Antumbra | Instead of changing the hybrid's own anatomy, it will create a second body. This double is constantly healing, is under the direct control of the hybrid, disintegrating if outside the hybrid's range. The two bodies share senses, with the hybrid having a vague understanding of the double's perception. The rarest type. |
 ## …/regeneration
@@ -56,7 +56,7 @@ Generally, these transformations will fall into three categories:
 Hybrids in this state will also constantly regenerate, able to recover from almost all injuries, including those done to the central nervous system, as it will rebuild the body around the genetic blueprint acquired during fusion.
 ## …/silver_blood
 
-The [[blood]] of the hybrid will turn silver and become extremely toxic for other beings, and only mildly unpleasant for other [[devils|Devils]].
+The [[blood]] of hybrid will turn silver and become extremely toxic for other beings, and only mildly unpleasant for other [[devils|Devils]].
 # .limitations
 <div class="bestiary-divider"></div>
 
@@ -69,4 +69,4 @@ This can be somewhat circumvented by consuming the [[blood]] of others, which wi
 
 Hybrids cannot heal from [[divine_flame|Divine Flame]] or [[hellfire|Hellfire]] wounds.
 
-Overusing their transformation will result in the spread of [[chromic_rot|Chromic Rot]] to others of their type, excluding other hybrids and [[revolutions|Revolutions]].
+[[humans|Human]] hybrids using their transformation will result in the spread of [[chromic_rot|Chromic Rot]], excluding other hybrids and [[revolutions|Revolutions]].
