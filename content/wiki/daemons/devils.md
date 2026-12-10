@@ -23,7 +23,7 @@ As a group, Devils share little to no similarity with each other. No two Devil t
 - All Devils are part of a faux-hive mind through the [[anima|Anima]] field, allowing Violence Against Nature to unidirectionally communicate with them and command them by screaming.
 - A Devil's base strength is directly proportionate with the local [[anima|Anima]] resonance, getting weaker or stronger based on said resonance.
 
-All of these traits are because, unlike regular life forms, Devils are entirely made out of [[anima|Anima]], drawing from the imprints of life that exists, once existed, or never existed at all. This is also what allows them to regenerate from [[divine_flame|Divine Flame]], as the excess [[anima|Anima]] chokes out the flame, with the only only temporarily preventing regeneration. The only way to permanently damage a Devil is if the attack is imbued with the [[blue_rose|Blue Rose]].
+All of these traits are because, unlike regular life forms, Devils are entirely made out of [[anima|Anima]], drawing from all life that exists, once existed, or never existed at all. This is also what allows them to regenerate from [[divine_flame|Divine Flame]], as the excess [[anima|Anima]] chokes out the flame, with the only only temporarily preventing regeneration. The only way to permanently damage a Devil is if the attack is imbued with the [[blue_rose|Blue Rose]].
 
 Each individual Devil creates a noticeable amplifier effect, causing the immediate [[anima|Anima]] resonance to spike. [[pandiavolum|Pandiavolum]], which has the highest [[anima|Anima]] resonance across dimensions, is home to the largest and strongest Devil population.
 
