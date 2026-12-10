@@ -18,11 +18,11 @@ aliases:
   <img src="/assets/placeholder_icon.svg" alt="Toxin"/>
 </div>
 
-The toxin is an incredibly deadly gas created by Violence Against God.
+The toxin is an incredibly deadly gas, created by Violence Against God as a weapon against the [[angels|Angels]].
 # .source
 <div class="bestiary-divider"></div>
 
-The toxin first appeared during the [[devil_parade|Parade]] as a weapon against the [[angels|Angels]], and is now found throughout the entirety of [[Sol]], as high as its exosphere and as low as its ocean floor.
+The toxin was first deployed during the [[devil_parade|Parade]], and is now found throughout the entirety of [[Sol]], as high as its exosphere and as low as its ocean floor.
 # .properties
 <div class="bestiary-divider"></div>
 

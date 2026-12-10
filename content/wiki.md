@@ -7,54 +7,39 @@ description: "The Official VIOLENCE Wiki."
 socialImage: https://violence-project.com/assets/logo_icon.png
 ---
 <br><a href="/" class="nav-button">← HOME</a>
-<div class="seam">
-<div class="seam__title">TYPES</div>
+<div class="wiki-grid">
 
-  <a class="seam-card seam-card--a" href="/wiki/angels">
-    <div class="seam-card__bg seam-card__bg--solid seam-card__bg--white"></div>
-    <div class="seam-card__content">
-      <img class="seam-card__logo" src="/assets/icons/angels.svg" alt="Angels">
-      <span class="seam-card__label">ANGELS</span>
-    </div>
+  <a href="/wiki/angels" class="wiki-card">
+    <img src="assets/icons/angels.svg" width="80" height="80" class="wiki-card__icon wiki-card__icon--invert" alt="Angels"/>
+    <span class="wiki-card__label">.angels</span>
   </a>
 
-  <a class="seam-card seam-card--b" href="wiki/humans">
-    <div class="seam-card__bg seam-card__bg--solid seam-card__bg--green"></div>
-    <div class="seam-card__content">
-      <img class="seam-card__logo" src="/assets/icons/humans.svg" alt="Humans">
-      <span class="seam-card__label">HUMANS</span>
-    </div>
+ <a href="/wiki/humans" class="wiki-card">
+    <img src="assets/icons/humans.svg" width="80" height="80" class="wiki-card__icon wiki-card__icon--invert" alt="Humans"/>
+    <span class="wiki-card__label">.humans</span>
   </a>
 
-  <a class="seam-card seam-card--c" href="/wiki/daemons">
-    <div class="seam-card__bg seam-card__bg--solid seam-card__bg--violet"></div>
-    <div class="seam-card__content">
-      <img class="seam-card__logo" src="/assets/icons/daemons.svg" alt="Daemons">
-      <span class="seam-card__label">DAEMONS</span>
-    </div>
+  <a href="/wiki/daemons" class="wiki-card">
+    <img src="assets/icons/daemons.svg" width="80" height="80" class="wiki-card__icon wiki-card__icon--invert" alt="Daemons"/>
+    <span class="wiki-card__label">.daemons</span>
   </a>
 
 </div>
-<div class="seam seam--duo">
-<div class="seam__title">DIMENSIONS</div>
+<div class="compendium-divider" aria-hidden="true"></div>
+<div class="wiki-grid">
 
-  <a class="seam-card seam-card--left" href="/wiki/sol">
-    <div class="seam-card__bg seam-card__bg--solid seam-card__bg--red"></div>
-    <div class="seam-card__content">
-      <img class="seam-card__logo" src="/assets/icons/sol.svg" alt="SOL">
-      <span class="seam-card__label">SOL</span>
-    </div>
+  <a href="/wiki/sol" class="wiki-card">
+    <img src="assets/icons/sol.svg" width="80" height="80" class="wiki-card__icon" alt="Sol"/>
+    <span class="wiki-card__label">.sol</span>
   </a>
 
-  <a class="seam-card seam-card--right" href="/wiki/flipside">
-    <div class="seam-card__bg seam-card__bg--solid seam-card__bg--purple"></div>
-    <div class="seam-card__content">
-      <img class="seam-card__logo" src="/assets/icons/flipside.svg" alt="">
-      <span class="seam-card__label">FLIPSIDE</span>
-    </div>
+<a href="/wiki/flipside" class="wiki-card">
+    <img src="assets/icons/flipside.svg" width="80" height="80" class="wiki-card__icon" alt="FLIPSIDE"/>
+    <span class="wiki-card__label">.flipside</span>
   </a>
 
 </div>
+<div class="compendium-divider" aria-hidden="true"></div>
 <div class="wiki-grid">
 
  <a href="/wiki/timeline" class="wiki-card">
@@ -98,4 +83,3 @@ socialImage: https://violence-project.com/assets/logo_icon.png
   </a>
 
 </div>
-<div class="compendium-divider" aria-hidden="true"></div>
