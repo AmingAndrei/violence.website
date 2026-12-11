@@ -4,6 +4,10 @@ tags:
   - chimera
 aliases:
   - Fae
+  - half-breed
+  - half-breeds
+  - Half-breed
+  - Half-breeds
 ---
 <br><a href="/wiki/daemons/chimeras" class="nav-button">← CHIMERAS</a>
 <br>

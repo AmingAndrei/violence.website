@@ -24,7 +24,7 @@ After the [[devil_parade|Parade]], almost all humans live in [[city_zero|City Ze
 
 Humans come in different sub-types:
 - [[hybrids|Hybrids]], created when a human fuses to a [[clutch_beetles|Clutch Beetle]].
-- Half-breeds, if one of the parents is a [[fae|Fae]].
+- [[fae|Half-breeds]], if one of the parents is a [[fae|Fae]].
 - [[viewers|Viewers]], created when a human is personally killed by Violence Against Art.
 - [[revolutions|Revolutions]], embodying the best of what humanity has to offer.
 
@@ -34,12 +34,12 @@ The full reproduction table is:
 | ------------------- | ------------------- | ------------------- |
 | [[hybrids\|Hybrid]] | [[humans\|Human]]   | [[hybrids\|Hybrid]] |
 | [[hybrids\|Hybrid]] | [[hybrids\|Hybrid]] | [[hybrids\|Hybrid]] |
-| [[fae\|Fae]]        | [[humans\|Human]]   | Half-breed          |
-| [[fae\|Fae]]        | [[hybrids\|Hybrid]] | Half-breed          |
-| Half-breed          | [[humans\|Human]]   | [[humans\|Human]]   |
-| [[hybrids\|Hybrid]] | Half-breed          | [[humans\|Human]]   |
-| Half-breed          | Half-breed          | [[humans\|Human]]   |
-| [[fae\|Fae]]        | Half-breed          | Half-breed          |
+| [[fae\|Fae]]        | [[humans\|Human]]   | [[fae\|Half-breed]] |
+| [[fae\|Fae]]        | [[hybrids\|Hybrid]] | [[fae\|Half-breed]] |
+| [[fae\|Half-breed]] | [[humans\|Human]]   | [[humans\|Human]]   |
+| [[hybrids\|Hybrid]] | [[fae\|Half-breed]] | [[humans\|Human]]   |
+| [[fae\|Half-breed]] | [[fae\|Half-breed]] | [[humans\|Human]]   |
+| [[fae\|Fae]]        | [[fae\|Half-breed]] | [[fae\|Half-breed]] |
 
   <a href="/wiki/humans/revolutions" class="main-nav-card">
     <img src="/assets/icons/revolutions.svg" width="80" height="80" class="main-nav-card__icon main-nav-card__icon--invert" alt="Revolutions"/>

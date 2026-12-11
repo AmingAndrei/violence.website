@@ -31,12 +31,12 @@ Hybrids will give birth to other hybrids, if:
 | ------------------- | ------------------- | ------------------- |
 | [[hybrids\|Hybrid]] | [[humans\|Human]]   | [[hybrids\|Hybrid]] |
 | [[hybrids\|Hybrid]] | [[hybrids\|Hybrid]] | [[hybrids\|Hybrid]] |
-| [[fae\|Fae]]        | [[humans\|Human]]   | Half-breed          |
-| [[fae\|Fae]]        | [[hybrids\|Hybrid]] | Half-breed          |
-| Half-breed          | [[humans\|Human]]   | [[humans\|Human]]   |
-| [[hybrids\|Hybrid]] | Half-breed          | [[humans\|Human]]   |
-| Half-breed          | Half-breed          | [[humans\|Human]]   |
-| [[fae\|Fae]]        | Half-breed          | Half-breed          |
+| [[fae\|Fae]]        | [[humans\|Human]]   | [[fae\|Half-breed]] |
+| [[fae\|Fae]]        | [[hybrids\|Hybrid]] | [[fae\|Half-breed]] |
+| [[fae\|Half-breed]] | [[humans\|Human]]   | [[humans\|Human]]   |
+| [[hybrids\|Hybrid]] | [[fae\|Half-breed]] | [[humans\|Human]]   |
+| [[fae\|Half-breed]] | [[fae\|Half-breed]] | [[humans\|Human]]   |
+| [[fae\|Fae]]        | [[fae\|Half-breed]] | [[fae\|Half-breed]] |
 # .abilities
 <div class="bestiary-divider"></div>
 

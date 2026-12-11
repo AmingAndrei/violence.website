@@ -53,4 +53,4 @@ The [[coloratura|Coloratura]] is a festival that functions as a period of sancti
 # .initiation
 <div class="bestiary-divider"></div>
 
-Initiation into Chromaticism is exceptionally difficult, with the overwhelming majority of Chromaticans being born into the faith. [[hybrids|Hybrids]] and [[fae|Fae]] half-breeds are prohibited from joining, with existing members subject to excommunication. [[chromic_rot|Chromic Rot]] is interpreted as a punishment from Fair Lady Chroma for the continued existence of [[hybrids]].
+Initiation into Chromaticism is exceptionally difficult, with the overwhelming majority of Chromaticans being born into the faith. [[hybrids|Hybrids]] and [[fae|half-breeds]] are prohibited from joining, with existing members subject to excommunication. [[chromic_rot|Chromic Rot]] is interpreted as a punishment from Fair Lady Chroma for the continued existence of [[hybrids]], used as argument during discussions on the [[hybrid_question|Hybrid Question]].

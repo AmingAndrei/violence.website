@@ -15,7 +15,7 @@ aliases:
 
 The Violence Against Self (~5000 [[timeline|AAV]]) was the event that birthed the [[supreme_acts_of_violence|Supreme Acts of Violence]].
 
-The exact details were lost to time, but it is known to have revolved around a conflict between Adam, the First [[revolutions|Revolution]], and Minos, leader of the [[angels|Angels]].
+The exact details were lost to time, but it is known to have revolved around a conflict between Adam, the First [[revolutions|Revolution]], and Minos, Judge of the [[angels|Angels]].
 
 Adam carved a daughter out of his own spirit, Violence Against Nature, allowing [[devils|Devils]] to take shape out of [[anima|Anima]] itself, and transformed the tool he used into the [[shaper|Shaper]]. What remained of Adam became Violence Against God and Violence Against Art, while the remains of the corpse grew into the _Etz Chaim_, the tree around which [[pandiavolum|Pandiavolum]] would later be built.
 

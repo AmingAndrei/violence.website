@@ -41,12 +41,12 @@ Clutch Beetles reproduce asexually. They lay thousands of eggs at a time, out of
 | ------------------- | ------------------- | ------------------- |
 | [[hybrids\|Hybrid]] | [[humans\|Human]]   | [[hybrids\|Hybrid]] |
 | [[hybrids\|Hybrid]] | [[hybrids\|Hybrid]] | [[hybrids\|Hybrid]] |
-| [[fae\|Fae]]        | [[humans\|Human]]   | Half-breed          |
-| [[fae\|Fae]]        | [[hybrids\|Hybrid]] | Half-breed          |
-| Half-breed          | [[humans\|Human]]   | [[humans\|Human]]   |
-| [[hybrids\|Hybrid]] | Half-breed          | [[humans\|Human]]   |
-| Half-breed          | Half-breed          | [[humans\|Human]]   |
-| [[fae\|Fae]]        | Half-breed          | Half-breed          |
+| [[fae\|Fae]]        | [[humans\|Human]]   | [[fae\|Half-breed]] |
+| [[fae\|Fae]]        | [[hybrids\|Hybrid]] | [[fae\|Half-breed]] |
+| [[fae\|Half-breed]] | [[humans\|Human]]   | [[humans\|Human]]   |
+| [[hybrids\|Hybrid]] | [[fae\|Half-breed]] | [[humans\|Human]]   |
+| [[fae\|Half-breed]] | [[fae\|Half-breed]] | [[humans\|Human]]   |
+| [[fae\|Fae]]        | [[fae\|Half-breed]] | [[fae\|Half-breed]] |
 
 
 The abilities of the parent cannot be used to predict the abilities of the child.
