@@ -19,7 +19,7 @@ Chromic Rot is a [[hybrids|hybrid]]-spread [[curses|curse]].
 
 Chromic Rot originates from [[hybrids]] and usage of their transformation. As it is understood, overuse will create an [[anima|Anima]] variable that, when intercepted by a regular [[humans|human]], fails to be interpreted, causing it to corrupt and Chromic Rot to spontaneously manifest inside their body.
 
-The host will always be selected at random from the entire [[humans|human]] population. Other [[hybrids]] and [[revolutions|Revolutions]] are immune to its effects. Its name was coined by the [[chromacy|Chromacy]], choosing to interpret it as a punishment by Lady Chroma for the continued existence of [[hybrids]]. Only [[humans|human]] [[hybrids]] can spread Chromic Rot.
+The host will always be selected at random from the entire [[humans|human]] population. Other [[hybrids]] and [[humans|Revolutions]] are immune to its effects. Its name was coined by the [[chromacy|Chromacy]], choosing to interpret it as a punishment by Lady Chroma for the continued existence of [[hybrids]]. Only [[humans|human]] [[hybrids]] can spread Chromic Rot.
 # .effects
 <div class="bestiary-divider"></div>
 

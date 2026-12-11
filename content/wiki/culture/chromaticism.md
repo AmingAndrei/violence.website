@@ -31,7 +31,7 @@ The supreme authority and object of worship of Chromaticism is Fair Lady Chroma,
 
 Chromaticism considers the spiritual and physical worlds to be one. Upon death, individuals remain within their loved ones, helping them for as long as they are needed, before peacefully ceasing to exist and making room for new lives. [[humans|Humanity]] is considered no less divine than it is ordinary.
 
-The Golden Path represents the future humanity is meant to follow, interpreted through the readings of the Oracle Machine.
+The Golden Path represents the future [[humans|humanity]] is meant to follow, interpreted through the readings of the Oracle Machine.
 # .morality
 <div class="bestiary-divider"></div>
 

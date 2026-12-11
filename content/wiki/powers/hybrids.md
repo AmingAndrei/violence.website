@@ -69,4 +69,4 @@ This can be somewhat circumvented by consuming the [[blood]] of others, which wi
 
 Hybrids cannot heal from [[divine_flame|Divine Flame]] or [[hellfire|Hellfire]] wounds.
 
-[[humans|Human]] hybrids using their transformation will result in the spread of [[chromic_rot|Chromic Rot]], excluding other hybrids and [[revolutions|Revolutions]].
+[[humans|Human]] hybrids using their transformation will result in the spread of [[chromic_rot|Chromic Rot]], excluding other hybrids and [[humans|Revolutions]].

@@ -26,7 +26,7 @@ Viewers like to watch. They gravitate around Violence Against Art.
 
 Viewers cannot communicate, are completely intangible and cannot interact in any meaningful way with the world.
 
-Normally, Viewers are completely invisible, even to Violence Against Art, although he has the ability to make them visible at will. Viewers created from [[revolutions|Revolutions]] can partially oppose this, as they while Violence Against Art can force them back into invisibility, they will always remain visible to him.
+Normally, Viewers are completely invisible, even to Violence Against Art, although he has the ability to make them visible at will. Viewers created from [[humans|Revolutions]] can partially oppose this, as they while Violence Against Art can force them back into invisibility, they will always remain visible to him.
 # .production
 <div class="bestiary-divider"></div>
 

@@ -13,7 +13,7 @@ aliases:
   <span class="timeline-image__perf"></span>
 </div>
 
-The [[chalk|Chalk]] Plague (660 [[timeline|AAV]]-652 [[timeline|AAV]]) was a plague started by Violence Against Art with the goal of birthing a [[revolutions|Revolution]].
+The [[chalk|Chalk]] Plague (660 [[timeline|AAV]]-652 [[timeline|AAV]]) was a plague started by Violence Against Art with the goal of birthing a [[humans|Revolution]].
 
 In 660 [[timeline|AAV]], Violence Against Art deployed Chiron and the [[chalk|Chalk]] on [[sol|Sol]], with Chiron's role being to maintain its spread and gather information through the [[curses|curse]]'s hosts. During this time, numerous medical advancements were developed as a way of combating the plague, albeit none could actually treat it.
 

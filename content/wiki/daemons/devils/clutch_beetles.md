@@ -18,7 +18,7 @@ Clutch Beetles are extremely [[anima|Anima]]-sensitive, and can vary drastically
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Clutch Beetles are parasitic organisms. While they can survive as independent organisms, they will attempt to parasitise a possible host whenever given the chance, with all non-[[daemons|Daemon]], non-[[angels|Angel]] and non-[[revolutions|Revolution]] vertebrates being viable candidates. They will, however, prefer beings that are injured or dying. Their general behaviour, such as aggressiveness and sociality, varies drastically between individuals.
+Clutch Beetles are parasitic organisms. While they can survive as independent organisms, they will attempt to parasitise a possible host whenever given the chance, with all non-[[daemons|Daemon]], non-[[angels|Angel]] and non-[[humans|Revolution]] vertebrates being viable candidates. They will, however, prefer beings that are injured or dying. Their general behaviour, such as aggressiveness and sociality, varies drastically between individuals.
 
 The process begins with the Clutch Beetle attaching itself to the nape of the organism. It will then painlessly make its way inside, attaching itself to the host's brainstem, before merging to the host's peripheral nervous system, replacing the nerves throughout its body with the Clutch Beetle's. Clutch Beetles are forever fused to their hosts, and the resulting organisms are [[hybrids]]. The process takes less than a second and releases large quantities of heat and light.
 # .abilities

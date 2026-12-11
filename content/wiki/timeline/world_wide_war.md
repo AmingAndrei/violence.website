@@ -14,7 +14,7 @@ aliases:
   <span class="timeline-image__perf"></span>
 </div>
 
-The World Wide War (WWW, 28.07.92 [[timeline|AAV]]-06.08.52 [[timeline|AAV]]) was a 40 year global conflict started by Violence Against Art with the goal of birthing a [[revolutions|Revolution]].
+The World Wide War (WWW, 28.07.92 [[timeline|AAV]]-06.08.52 [[timeline|AAV]]) was a 40 year global conflict started by Violence Against Art with the goal of birthing a [[humans|Revolution]].
 
 The actual inciting event that started the war was lost to time, but it is known Violence Against Art was the one that orchestrated it. Within a few months of the start of the war in 28.07.92 [[timeline|AAV]], every single nation on [[Sol]] joined.
 
