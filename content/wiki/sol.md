@@ -20,70 +20,54 @@ Compared to the [[flipside|FLIPSIDE]], Sol has a rather low [[anima|Anima]] reso
 
 ---
 
-<div class="hex-grid">
+<div class="curses-grid">
 
-<a href="/wiki/sol/city_zero" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.city_zero</span>
+ <a href="/wiki/sol/city_zero" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.city_zero</div>
 </a>
 
-<a href="/wiki/sol/signal_stations" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.signal<wbr>_stations</span>
+<a href="/wiki/sol/signal_stations" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.signal<wbr>_stations</div>
 </a>
 
-<a href="/wiki/sol/spine" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.spine</span>
+<a href="/wiki/sol/spine" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.spine</div>
 </a>
 
-<a href="/wiki/sol/foundation" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.foundation</span>
+<a href="/wiki/sol/foundation" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.foundation</div>
 </a>
 
-<a href="/wiki/sol/sarcophagus" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.sarcophagus</span>
+<a href="/wiki/sol/sarcophagus" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.sarcophagus</div>
 </a>
 
-<a href="/wiki/sol/choir_cathedral" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.choir<wbr>_cathedral</span>
+<a href="/wiki/sol/choir_cathedral" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.choir<wbr>_cathedral</div>
 </a>
 
-<a href="/wiki/sol/kraterwerk" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.kraterwerk</span>
+<a href="/wiki/sol/kraterwerk" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.kraterwerk</div>
 </a>
 
-<a href="/wiki/sol/rojachert" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.rojachert</span>
+<a href="/wiki/sol/rojachert" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.rojachert</div>
 </a>
 
 </div>

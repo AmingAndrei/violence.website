@@ -2282,6 +2282,97 @@ a.timeline__item--yellow:hover .timeline__name {
   }
 }
 
+// ─── Base Cards ────────────────────────────────────────────────────────────
+.base-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  width: 100%;
+  margin: 2rem 0;
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+.base-card {
+  display: block !important;
+  border-radius: 10px !important;
+  background: #ffffff !important;
+  padding: 15px !important;
+  transition: transform 0.15s ease;
+
+  &:hover { transform: scale(1.05); }
+
+  @media (max-width: 768px) {
+    padding: 8px !important;
+    border-radius: 7px !important;
+  }
+}
+
+.base-card__inner {
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.base-card__image {
+  aspect-ratio: 1/1;
+  background: #000 center/cover no-repeat;
+}
+
+.base-card__bar {
+  height: 6px;
+  flex-shrink: 0;
+  background: #ffffff;
+
+  @media (max-width: 768px) { height: 4px; }
+}
+
+.base-card__name {
+  padding: 12px 8px;
+  background: #000;
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.5rem;
+  letter-spacing: 0.18em;
+
+  @media (max-width: 768px) {
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    padding: 8px 4px;
+  }
+}
+
+.base-image {
+  float: left;
+  margin: 0 60px 16px 0;
+  padding: 12px;
+  display: inline-block;
+  line-height: 0;
+  border: 2px solid transparent;
+  background: linear-gradient(#000, #000) padding-box,
+              linear-gradient(#ffffff, #ffffff) border-box;
+
+  img {
+    display: block;
+    width: 300px;
+    height: auto;
+  }
+
+  @media (max-width: 768px) {
+    margin: 0 16px 4px 0;
+    padding: 5px;
+    border-width: 1px;
+
+    img {
+      width: 140px;
+    }
+  }
+}
+
 // ─── Placeholder Card ─────────────────────────────────────────────────────────
 .bestiary-card--placeholder {
   display: flex;

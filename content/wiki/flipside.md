@@ -24,14 +24,12 @@ The FLIPSIDE is dimensionally expanding, as the negation effect slowly erodes at
 
 ---
 
-<div class="hex-grid">
+<div class="curses-grid">
 
-<a href="/wiki/flipside/pandiavolum" class="hex-tile">
-  <span class="hex-tile__shape">
-    <span class="hex-tile__edge"></span>
-    <span class="hex-tile__fill" style="background-image: url('/assets/placeholder.gif');"></span>
-  </span>
-  <span class="hex-tile__name">.pandiavolum</span>
+ <a href="/wiki/flipside/pandiavolum" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.pandiavolum</div>
 </a>
 
 </div>
