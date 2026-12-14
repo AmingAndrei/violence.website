@@ -17,7 +17,7 @@ The Cursed Nails are an [[absolutes|Absolute]], embodying the concept of finalit
 # .design
 <div class="bestiary-divider"></div>
 
-The Cursed Nails are a group of flat head nails, each ~13 cm in length. The material they're made of appears as a mix between tungsten and volcanic glass. They appear to have no surface imperfections.
+The Cursed Nails are a group of twenty flat head nails, each ~13 cm in length. The material they're made of appears as a mix between tungsten and volcanic glass. They appear to have no surface imperfections.
 # .abilities
 <div class="bestiary-divider"></div>
 

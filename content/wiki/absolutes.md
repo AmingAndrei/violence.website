@@ -19,14 +19,6 @@ Absolutes do have one counter, that being [[hellfire|Hellfire]], which can not o
 
 <div class="absolutes-grid">
 
-  <a class="absolutes-card" href="/wiki/absolutes/black_box">
-    <div class="absolutes-card__frame" style="background-image:url('/assets/placeholder.gif');">
-      <span class="absolutes-card__corner absolutes-card__corner--tl"></span>
-      <span class="absolutes-card__corner absolutes-card__corner--br"></span>
-    </div>
-    <div class="absolutes-card__label">.black_box</div>
-  </a>
-
   <a class="absolutes-card" href="/wiki/absolutes/nightmare_shackles">
     <div class="absolutes-card__frame" style="background-image:url('/assets/placeholder.gif');">
       <span class="absolutes-card__corner absolutes-card__corner--tl"></span>

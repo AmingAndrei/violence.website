@@ -43,7 +43,7 @@ Daemons are grouped into low Daemons and high Daemons, based on abilities and co
     <span class="spine__title">.████</span>
     <span class="spine__base"></span>
   </a>
-  <a class="spine spine--aquilas" href="#">
+  <a class="spine spine--gryphons" href="#">
     <span class="spine__sigil">x</span>
     <span class="spine__title">.████</span>
     <span class="spine__base"></span>

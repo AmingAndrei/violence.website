@@ -14,9 +14,7 @@ socialImage: https://violence-project.com/assets/logo_icon.png
 </a>
 
 </div>
-
----
-
+<div class="bestiary-divider"></div>
 <div class="book-grid">
 
 <a href="/books" class="book-cover"
