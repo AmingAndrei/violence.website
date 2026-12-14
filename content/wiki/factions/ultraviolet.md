@@ -46,14 +46,14 @@ Operators are recruited from the civilian population, either through application
 | Active    |                                                                                                        |                   |                                                             |
 | --------- | ------------------------------------------------------------------------------------------------------ | ----------------- | ----------------------------------------------------------- |
 |           | Swordsman's Division                                                                                   | Victor's Division | Dogman's Division                                           |
-| Captain   | Lorand Aorello ([[somas\|Soma // Vexer]])                                                              | Victor (Victor)   | Chromopher Adoki ([[humans\|Human]] // [[hybrids\|Hybrid]]) |
+| Captain   | Lorand Aorello ([[somas\|Soma // Vexer]])                                                              | VICTOR (Victor)   | Chromopher Adoki ([[humans\|Human]] // [[hybrids\|Hybrid]]) |
 | Operators | Jacques Ren ([[humans\|Human]] // [[hybrids\|Hybrid]])<br>Azuria Velos ([[steel_sharks\|Steel Shark]]) | -                 | -                                                           |
 
-| Retired |                                                        |                            |
-| ------- | ------------------------------------------------------ | -------------------------- |
-|         | Iceman's Division¹                                     | Victor's Division¹         |
-| Captain | Radek Preda ([[humans\|Human]] // [[hybrids\|Hybrid]]) | Victor ([[humans\|Human]]) |
-| Reason  | Voluntary Resignation                                  | Death                      |
+| Retired |                                                        |                                                        |
+| ------- | ------------------------------------------------------ | ------------------------------------------------------ |
+|         | Iceman's Division¹                                     | Victor's Division¹                                     |
+| Captain | Radek Preda ([[humans\|Human]] // [[hybrids\|Hybrid]]) | Victor Sima ([[humans\|Human]] // [[hybrids\|Hybrid]]) |
+| Reason  | Voluntary Resignation                                  | Death                                                  |
 
 ¹Divisions part of the expedition branch of the [[acheron_project|Acheron project]].
 # .conduct

@@ -32,4 +32,16 @@ The FLIPSIDE is dimensionally expanding, as the negation effect slowly erodes at
     <div class="curses-card__name">.pandiavolum</div>
 </a>
 
+ <a href="/wiki/flipside/styx" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.styx</div>
+</a>
+
+ <a href="/wiki/flipside/phlegethon" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.phlegethon</div>
+</a>
+
 </div>

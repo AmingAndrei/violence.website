@@ -50,7 +50,7 @@ Daemons are grouped into low Daemons and high Daemons, based on abilities and co
   </a>
   <a class="spine spine--leviathans" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.████</span>
+    <span class="spine__title">.LEVIATHANS</span>
     <span class="spine__base"></span>
   </a>
 </div>

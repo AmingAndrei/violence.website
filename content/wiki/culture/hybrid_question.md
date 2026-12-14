@@ -20,6 +20,6 @@ aliases:
 
 The [[hybrids|Hybrid]] Question is a wide-ranging debate within [[city_zero|City Zero]] that pertained to the appropriate status and treatment of [[hybrids]].
 
-The main rhetoric used against [[hybrids]] revolves around the concept of a "great replacement": since [[hybrids|hybrid]] parents will give birth to more [[hybrids]], and only regular [[humans]] are affected by [[chromic_rot|Chromic Rot]], the thought follows that [[hybrids]] will eventually fully replace [[humans]] as a type, which will be lead to extinction. 
+The main rhetoric used against [[hybrids]] revolves around the concept of a "great replacement": since [[hybrids|hybrid]] parents will give birth to more [[hybrids]], and only regular [[humans]] are affected by [[chromic_rot|Chromic Rot]], the thought follows that [[hybrids]] will eventually fully replace [[humans]] as a type, which will lead to extinction. 
 
-This debate is further fueled anti-[[hybrids|hybrid]] sentiment of the [[chromacy|Chromacy]] and the discourse of anti-[[hybrids|hybrid]] parties within the [[pale|Pale]], which push for their segregation from society or outright euthanasia.
+This debate is further fuelled by anti-[[hybrids|hybrid]] sentiment of the [[chromacy|Chromacy]], and the discourse of anti-[[hybrids|hybrid]] parties within the [[pale|Pale]], which push for their segregation from society or outright euthanasia.
