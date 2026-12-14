@@ -10,7 +10,7 @@ aliases:
 <br><a href="/wiki" class="nav-button">← WIKI</a><br>
 Daemons represent the native wildlife of the [[flipside|FLIPSIDE]]. 
 
-Daemons are grouped into low Daemons and high Daemons, based on abilities and complexity of their relation to [[anima|Anima]]. They are all immune to the [[toxin]] and to the [[flipside|FLIPSIDE]]'s negation effect.
+Daemons are grouped into Low Daemons and High Daemons. They are all immune to the [[toxin]] and to the [[flipside|FLIPSIDE]]'s negation effect.
 
 ---
 
@@ -35,17 +35,17 @@ Daemons are grouped into low Daemons and high Daemons, based on abilities and co
 <div class="row">
   <a class="spine spine--sirens" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.████</span>
+    <span class="spine__title">.SIRENS</span>
     <span class="spine__base"></span>
   </a>
   <a class="spine spine--empusas" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.████</span>
+    <span class="spine__title">.EMPUSAS</span>
     <span class="spine__base"></span>
   </a>
-  <a class="spine spine--gryphons" href="#">
+  <a class="spine spine--alicantos" href="#">
     <span class="spine__sigil">x</span>
-    <span class="spine__title">.████</span>
+    <span class="spine__title">.ALICANTOS</span>
     <span class="spine__base"></span>
   </a>
   <a class="spine spine--leviathans" href="#">

@@ -18,7 +18,7 @@ aliases:
   <img src="/assets/factions/sav_logo.png" alt="Supreme Acts of Violence"/>
 </div>
 
-The Supreme Acts of Violence are the most violent beings in the world, and uncontested rulers of the [[flipside|FLIPSIDE]].
+The Supreme Acts of Violence, also erroneously called Heaven, are the most violent beings in the world, and uncontested rulers of the [[flipside|FLIPSIDE]].
 # .purpose
 <div class="bestiary-divider"></div>
 
