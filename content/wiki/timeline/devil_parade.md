@@ -15,7 +15,7 @@ aliases:
   <span class="timeline-image__perf"></span>
 </div>
 
-The [[devils|Devil]] Parade (<ruby>八百万悪魔夜行<rt>デビル・パレード</rt></ruby>, 10.03.0 [[timeline|AAV]]/[[timeline|AV]], 10.03.2006 AC), also known as the [[daemons|Daemon]] Parade was an a cataclysmic event.
+The [[devils|Devil]] Parade (<ruby>八百万悪魔夜行<rt>デビル・パレード</rt></ruby>, 10.03.0 [[timeline|AAV]]/[[timeline|AV]], 10.03.2006 AC), also known as the [[daemons|Daemon]] Parade was a cataclysmic event.
 
 The Parade was triggered by Violence Against Art with the help of Mihaela Rebreanu, and resulted in Violence Against Nature, along with countless [[devils|Devils]], pouring onto the surface of [[sol|Sol]], killing everything in sight. Numerous other [[daemons|Daemons]] were also caught in the torrent and stranded onto the planet.
 

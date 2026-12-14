@@ -27,7 +27,7 @@ Stone Wyrms are usually solitary creatures. They spend most of their time in the
 Stone Wyrms have the ability to phase through solid ground and rock. They achieve this by binding to silicates in surrounding material to their own cells, expelling them to create thrust. This allows them to swim through the ground without producing any sort of visual disturbance. 
 ## …/flight
 
-Flight is achieved create a strong vacuum in front of them, using the suction force to propel themselves forward. All the vacuumed air is expelled through their cell walls as a secondary form of propulsion. Their wings are too small and rigid to actually be useful for flight.
+Flight is achieved by creating a vacuum in front of them, using the suction force to propel themselves forward. All the vacuumed air is expelled through their cell walls as a secondary form of propulsion. Their wings are too small and rigid to actually be useful for flight.
 ## …/camouflage
 
 Stone Wyrms have the ability to camouflage themselves by sensing the chemical composition of surrounding silicate structures. This, in turn, allows their own cells to copy the appearance of the surrounding rock. They can also collapse their own bodies to flatten themselves, further blending in with the surrounding stone.

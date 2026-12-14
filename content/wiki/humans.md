@@ -20,7 +20,7 @@ Humans (_Homo sapiens_) are the sapient, dominant type on [[sol|Sol]].
 # .anatomy
 <div class="bestiary-divider"></div>
 
-Humans are primates, a high order of mammal. They achieve maturity at 18, reproduce sexually, give birth to live young, and pregnancy lasts 9 months. They have red [[blood]], and have a very primitive form of regeneration, capable of healing only very superficial wounds.
+Humans are primates, a high order of mammal. They reach maturity at 18, reproduce sexually, give birth to live young, and pregnancy lasts 9 months. They have red [[blood]], and have a very primitive form of regeneration, capable of healing only very superficial wounds.
 # .behaviour
 <div class="bestiary-divider"></div>
 
