@@ -18,4 +18,4 @@ The foundation is a 2 km deep abyss beneath [[city_zero|City Zero]], held up by 
 # .function
 <div class="bestiary-divider"></div>
 
-The foundation is used as temporary storage for the [[toxin]] extracted by [[city_zero|City Zero]]'s air filters, from where it is pumped far outside the city. Near the entrance to the foundation is the main [[venom_project|VENOM project]] facility. Also in the foundation is where the Serpent's 'main' physical body is located, and from where the barrier around [[city_zero|City Zero]] is backed.
+The foundation is used as temporary storage for the [[toxin]] extracted by [[city_zero|City Zero]]'s air filters, from where it is pumped far outside the city. Near the entrance to the foundation is the main [[venom_project|VENOM project]] facility. Also in the foundation is where the Serpent's 'Geryon' is located, and from where the barrier around [[city_zero|City Zero]] is backed.
