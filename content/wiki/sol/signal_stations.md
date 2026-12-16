@@ -26,9 +26,9 @@ Each Station is staffed at all times by one technician, working six-month shifts
 ## …/radar
 
 The Signal Stations function as a radar network, capable of detecting anything approaching [[city_zero|City Zero]]. A detection must be confirmed by the assigned technician before [[ultraviolet|Ultraviolet]] is dispatched to intercept.
-## …/coordinate_relay
+## …/relay
 
-The Station network is used for semi-local geolocation outside [[city_zero|City Zero]], by calculating the signal delay between different Stations.
+The Station network is used for semi-local geolocation outside [[city_zero|City Zero]], by calculating the signal delay between different Stations, and as broadcast relays for the [[radio_computer_network|Radio Computer Network]].
 ## …/barrier_amplifier
 
 The Signal Stations amplify the Serpent's barrier, extending its range far beyond [[city_zero|City Zero]]'s borders.
