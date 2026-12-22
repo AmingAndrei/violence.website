@@ -21,7 +21,7 @@ All Balauri possess 3 individual heads, mostly independent and supported by thei
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Balauri are solitary creatures. And despite their size, they are extremely curious and playful creatures, comparable to a house cat. They have little to no natural predators, with the exception of [[devils|Devils]].
+Balauri are close to passing the [[forbidden_fruit_test|Forbidden Fruit Test]] and are solitary creatures. And despite their size, they are extremely curious and playful creatures, comparable to a house cat. They have little to no natural predators, with the exception of [[devils|Devils]].
 # .abilities
 <div class="bestiary-divider"></div>
 

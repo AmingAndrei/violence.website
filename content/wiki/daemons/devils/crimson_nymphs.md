@@ -22,7 +22,7 @@ The upper, humanoid half is covered in comparatively smoother epidermis, along w
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Crimson Nymphs are sapient and very intelligent. They are mostly solitary and will establish large territories called 'gardens'. These gardens act as their hunting grounds, and as such they will keep them in utmost shape, managing the terrain and flora in such a way that it will provide an inherent advantage to the Crimson Nymph and its surrounding ecosystem. Crimson Nymphs will go out of their way to remove any elements which might prove hazardous to their gardens.
+Crimson Nymphs pass the [[forbidden_fruit_test|Forbidden Fruit Test]] and very intelligent. They are mostly solitary and will establish large territories called 'gardens'. These gardens act as their hunting grounds, and as such they will keep them in utmost shape, managing the terrain and flora in such a way that it will provide an inherent advantage to the Crimson Nymph and its surrounding ecosystem. Crimson Nymphs will go out of their way to remove any elements which might prove hazardous to their gardens.
 # .abilities
 <div class="bestiary-divider"></div>
 

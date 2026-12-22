@@ -18,7 +18,7 @@ Zmey have a reptilian body plan, reaching ~30 m in length, most of which is comp
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Zmey are solitary creatures. They are easily frightened, preferring to run instead of fight, but can become very aggressive if provoked for long periods, snapping at everything around them. They have photographic memory, can remember faces, and can hold grudges for life. They're also hoarders, gathering stuff they find interesting in their nests, usually shiny or metallic, and sometimes even smaller creatures.
+Zmey are close to passing the [[forbidden_fruit_test|Forbidden Fruit Test]] and are solitary creatures. They are easily frightened, preferring to run instead of fight, but can become very aggressive if provoked for long periods, snapping at everything around them. They have photographic memory, can remember faces, and can hold grudges for life. They're also hoarders, gathering stuff they find interesting in their nests, usually shiny or metallic, and sometimes even smaller creatures.
 # .abilities
 <div class="bestiary-divider"></div>
 

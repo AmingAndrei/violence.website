@@ -19,7 +19,7 @@ Circuit Titans are the biggest [[devils|Devil]] type, reaching a total height of
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Most if not all Circuit Titans are asleep. They sleep vertically, anchoring themselves into the ground. If an event of large enough violence were to occur, or if they were to be overly disturbed, they would wake up. They're extremely curious creatures and actively delight in spectating others. They are all single-minded, and all individuals obey the will of Violence Against Nature.
+Most if not all Circuit Titans are asleep. They sleep vertically, anchoring themselves into the ground. If an event of large enough violence were to occur, or if they were to be overly disturbed, they would wake up. They're extremely curious creatures and actively delight in spectating others. They are close but do not pass the [[forbidden_fruit_test|Forbidden Fruit Test]], as they are all single-minded, and all individuals obey the will of Violence Against Nature.
 # .abilities
 <div class="bestiary-divider"></div>
 

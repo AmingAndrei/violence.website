@@ -16,7 +16,7 @@ aliases:
 <br>
 <div class="bestiary-image--angel"> <img src="/assets/placeholder.gif" alt="HUMAN" /> </div>
 
-Humans (_Homo sapiens_) are the sapient, dominant type on [[sol|Sol]].
+Humans (_Homo sapiens_) are the dominant type on [[sol|Sol]], and the first type to be classified as passing the [[forbidden_fruit_test|Forbidden Fruit Test]].
 # .anatomy
 <div class="bestiary-divider"></div>
 

@@ -22,7 +22,7 @@ Fae have a humanoid body plan, reaching ~2 m in height. They have bluish-grey sk
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Fae are sapient, and highly social, forming large, highly industrialised cities and settlements. The lingua franca of Fae is [[faevael|Faevael]]. Their natural predators are [[mardykhora|Mardykhora]].
+Fae pass the [[forbidden_fruit_test|Forbidden Fruit Test]] and are highly social, forming large, highly industrialised cities and settlements. The lingua franca of Fae is [[faevael|Faevael]]. Their natural predators are [[mardykhora|Mardykhora]].
 # .abilities
 <div class="bestiary-divider"></div>
 

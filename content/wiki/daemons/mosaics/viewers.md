@@ -30,4 +30,4 @@ Normally, Viewers are completely invisible, even to Violence Against Art, althou
 # .production
 <div class="bestiary-divider"></div>
 
-Viewers are created when a [[humans|human]] is personally killed by Violence Against Art. They retain their minds and memories.
+Viewers are created when a [[humans|human]] is personally killed by Violence Against Art. They retain the entirety of their minds and memories.

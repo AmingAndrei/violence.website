@@ -24,7 +24,7 @@ The Shell is a humanoid construct piloted by the Heart, implemented as a last-di
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Somas are social and cooperative, from an outside perspective having very few differences from [[humans]].
+Somas pass the [[forbidden_fruit_test|Forbidden Fruit Test]], and are highly social and cooperative, from an outside perspective having very few differences from [[humans]].
 # .abilities
 <div class="bestiary-divider"></div>
 

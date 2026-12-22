@@ -18,7 +18,7 @@ Kirlian Mimics are colonial organisms, composed of multiple segments. Each super
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Kirlian Mimics spend their idle times posing dramatically, with their joints able to lock in place. They will occasionally switch position, as prolonged sedentariness will cause their joints to stiffen. They will quickly snap to action whenever something enters their sensory range, but they do seem to have a lack of prolonged object permanence.
+Kirlian Mimics do not pass the [[forbidden_fruit_test|Forbidden Fruit Test]]. They spend their idle times posing dramatically, with their joints able to lock in place. They will occasionally switch position, as prolonged sedentariness will cause their joints to stiffen. They will quickly snap to action whenever something enters their sensory range, but they do seem to have a lack of prolonged object permanence.
 # .abilities
 <div class="bestiary-divider"></div>
 
@@ -26,7 +26,7 @@ Kirlian Mimics spend their idle times posing dramatically, with their joints abl
 
 Kirlian Mimics can copy the abilities of other creatures. They do this by reading the behaviour of [[anima|Anima]] in relation to their target, emulating the reading and by extension the ability. Since they reproduce only the outcome, the possible downfalls that may come with the origin of the ability are ignored.
 
-Kirlian Mimics copy other abilities instinctually and immediately gain awareness of how to use them upon acquiring them, with no set limit of held abilities.
+Kirlian Mimics copy other abilities instinctually and immediately gain awareness of how to use upon acquiring them, with no set limit of held abilities.
 # .weaknesses
 <div class="bestiary-divider"></div>
 

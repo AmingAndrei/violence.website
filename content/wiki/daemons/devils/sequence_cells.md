@@ -18,7 +18,7 @@ The body of a Sequence Cell is composed entirely of sound waves. They have no se
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Sequence Cells are very primitive organisms. Most are not even all that hard to kill; the real difficulty of Sequence Cells is their extreme reproductive speed, as their environment can lead to them multiplying endlessly. They can be noticed from a distance through the unique sound they always emit, and their presence creates shapes in dust and sand.
+Sequence Cells are very primitive organisms, not passing the [[forbidden_fruit_test|Forbidden Fruit Test]]. Most are not even all that hard to kill; the real difficulty of Sequence Cells is their extreme reproductive speed, as their environment can lead to them multiplying endlessly. They can be noticed from a distance through the unique sound they always emit, and their presence creates shapes in dust and sand.
 # .abilities
 <div class="bestiary-divider"></div>
 

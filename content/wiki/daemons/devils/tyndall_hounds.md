@@ -5,6 +5,8 @@ tags:
 aliases:
   - Tyndall Hounds
   - Tyndall Hound
+  - Elder Tyndall Hounds
+  - Elder Tyndall Hound
 ---
 <br><a href="/wiki/daemons/devils" class="nav-button">← DEVILS</a>
 <br>
@@ -15,10 +17,16 @@ Tyndall Hounds (_Diavolos occultus_) are a type of canine [[devils|Devil]].
 <div class="bestiary-divider"></div>
 
 Tyndall Hounds are vaguely canine, reaching a shoulder height of ~120 cm and a length of ~160 cm. They are entirely skeletal in appearance, lacking any and all organs and muscles, leaving them as only a skeleton. All of their bones are sharp, pointed, and made of semi-opaque glass. Their head is also slightly oversized when compared to their body.
+
+Elder Tyndall Hounds are have a more humanoid appearance, reaching a shoulder height of ~130 cm and a length of ~180 cm. They move through a form of sprawling locomotion, but can shift to a bipedal stance in short bursts.
 # .behaviour
 <div class="bestiary-divider"></div>
 
 Tyndall Hounds are pack hunters, although they only form temporary groups during hunts then split, with an intelligence similar to that of a grey wolf. They can remain hidden and hibernating for years, remaining semi-aware of their surroundings, able to return to full capacity within seconds. Due to the glass structure of their skeleton, a moderately strong impact is enough to cripple if not outright kill one.
+
+Tyndall Hounds incrementally morph into Elders which each successful hunt. They are smarter, able to better manipulate their environment, and can command lesser individuals while hunting. Their bones are harder, but not tougher than regular Tyndall Hounds.
+
+Neither regular Tyndall Hounds nor Elders pass the [[forbidden_fruit_test|Forbidden Fruit Test]].
 # .abilities
 <div class="bestiary-divider"></div>
 

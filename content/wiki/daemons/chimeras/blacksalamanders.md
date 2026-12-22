@@ -19,7 +19,7 @@ Blacksalamanders have a reptilian body plan, reaching ~20 cm in length. They hav
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Blacksalamanders are nocturnal, and spend the day in damp, dark places. 
+Blacksalamanders are nocturnal, and spend the day in damp, dark places. They do not pass the [[forbidden_fruit_test|Forbidden Fruit Test]].
 
 They are the progenitor type of all [[chimeras]], the template used by the Furies to graft the [[divine_flame|Divine Flame]] into, allowing them to evolve and diversify into the other [[chimeras|Chimera]] types.
 # .abilities

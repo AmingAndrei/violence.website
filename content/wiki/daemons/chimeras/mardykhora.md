@@ -21,7 +21,7 @@ Their muzzles are elongated, and have a baboon-leonine appearance, further compo
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Mardykhora are apex predators, and are the natural predator of [[fae|Fae]]. They will stalk [[fae|Fae]] groups for days, taking down 2-3 individuals at a time. Despite being mostly solitary, they are highly emotive and communicative, capable of displaying a very wide range of emotions.
+Mardykhora are apex predators, and are the natural predator of [[fae|Fae]]. They will stalk [[fae|Fae]] groups for days, taking down 2-3 individuals at a time. Despite being mostly solitary, they are highly emotive and communicative, capable of displaying a very wide range of emotions, and are close to passing the [[forbidden_fruit_test|Forbidden Fruit Test]].
 # .abilities
 <div class="bestiary-divider"></div>
 

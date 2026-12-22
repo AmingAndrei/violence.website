@@ -18,7 +18,7 @@ Gordian Gorgons have a radially symmetrical anatomy, possessing ~30 muscular ten
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Gordian Gorgons are solitary, the only exception being very large hosts, where each controls its own region of the body. They use their host both for mobility and defence, as they cannot survive outside the host's body or change hosts, drying out and dying. They are not sapient, although they are curious beings, using their tendrils to tinker with their surroundings, and can even learn repetitive actions. While the [[devils|Devil]] itself leaves no smell behind, the corpse of the host does.
+Gordian Gorgons are solitary, the only exception being very large hosts, where each controls its own region of the body. They use their host both for mobility and defence, as they cannot survive outside the host's body or change hosts, drying out and dying. They do not pass the [[forbidden_fruit_test|Forbidden Fruit Test]], although they are curious beings, using their tendrils to tinker with their surroundings, and can even learn repetitive actions. While the [[devils|Devil]] itself leaves no smell behind, the corpse of the host does.
 # .abilities
 <div class="bestiary-divider"></div>
 

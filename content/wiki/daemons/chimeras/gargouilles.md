@@ -23,7 +23,7 @@ Grotesques are smaller, having a stockier build, reaching ~7 m. Their features a
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Both Gargouilles and Grotesques are mostly sedentary creatures. Their lifestyle involves entering long periods similar to brumation, resuming activity when the right conditions are met. Their hides can often become weathered from these long periods, and other lifeforms such as algae or moss can develop with ease.
+Neither Gargouilles nor Grotesques pass the [[forbidden_fruit_test|Forbidden Fruit Test]]. They are mostly sedentary creatures, as their lifestyle involves entering long periods similar to brumation, resuming activity when the right conditions are met. Their hides can often become weathered from these long periods, and other lifeforms such as algae or moss can develop with ease.
 
 Gargouilles will spend most of their lifetime solitary, guarding fixed territories their entire lives, attacking any creature that may appear as a threat and guarding those that it deems part of its territory. Grotesques form large colonies, living in underground cave systems. This is because compared to the hide of a Gargouille, a Grotesque hide is thicker, dries out faster and thus requires a much higher ambient humidity, without which it would turn brittle and cause painful gashes.
 # .abilities

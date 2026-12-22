@@ -21,7 +21,7 @@ Along the full length of their bodies and on their limbs are numerous frills, sp
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Cipactin are highly social, forming large herds composed of multiple family bands, each family consisting of ~20 individuals, of which 1 matriarch and her breeding/guard male, 2-4 subordinate males, with the rest being females and their offspring. They are used as beasts of burden by the [[fae]], for their strength and adaptability to different terrain.
+Cipactin do not pass the [[forbidden_fruit_test|Forbidden Fruit Test]], but are highly social, forming large herds composed of multiple family bands, each family consisting of ~20 individuals, of which 1 matriarch and her breeding/guard male, 2-4 subordinate males, with the rest being females and their offspring. They are used as beasts of burden by the [[fae]], for their strength and adaptability to different terrain.
 # .abilities
 <div class="bestiary-divider"></div>
 

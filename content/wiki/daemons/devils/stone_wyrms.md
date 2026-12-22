@@ -18,7 +18,7 @@ Stone Wyrms have a serpentine body plan, reaching ~30 m in length, possessing a 
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Stone Wyrms are usually solitary creatures. They spend most of their time in the ground, using vibrations to sense fauna above them, ambushing them and dragging them below ground. They do require air to breathe, making them susceptible to flooding, which will force them to resurface, although they can siphon air through the roots of nearby plants to bypass this. They are extremely intelligent, capable of forming complex hunting strategies.
+Stone Wyrms are usually solitary creatures, barely not passing the [[forbidden_fruit_test|Forbidden Fruit Test]]. They spend most of their time in the ground, using vibrations to sense fauna above them, ambushing them and dragging them below ground. They do require air to breathe, making them susceptible to flooding, which will force them to resurface, although they can siphon air through the roots of nearby plants to bypass this. They are extremely intelligent, capable of forming complex hunting strategies.
 # .abilities
 <div class="bestiary-divider"></div>
 

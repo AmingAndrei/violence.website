@@ -10,7 +10,7 @@ aliases:
 <br>
 <div class="bestiary-image--devil"> <img src="/assets/placeholder.gif" alt="STEEL SHARK" /> </div>
 
-Steel Sharks (_Diavolos diavolos_, <ruby>金属鮫<rt>スティール・シャーク</rt></ruby>) are the most dangerous and violent type of [[devils|Devil]], the kin of Violence Against Nature.
+Steel Sharks (_Diavolos diavolos_, <ruby>金属鮫<rt>スティール・シャーク</rt></ruby>) are the most violent type of [[devils|Devil]], the kin of Violence Against Nature.
 # .anatomy
 <div class="bestiary-divider"></div>
 
@@ -22,7 +22,7 @@ Steel Sharks are unanimously agreed to be the apex of the beauty standard no mat
 # .behaviour
 <div class="bestiary-divider"></div>
 
-Steel Sharks are sapient, voluntarily aggressive and find pleasure in causing as much violence as possible. While they do display sexual dimorphism similar to [[humans]], they have no inherent concept of gender or sex.
+Steel Sharks pass the [[forbidden_fruit_test|Forbidden Fruit Test]] and find pleasure in causing as much violence as possible. While they do display sexual dimorphism similar to [[humans]], they have no inherent concept of gender or sex.
 # .abilities
 <div class="bestiary-divider"></div>
 

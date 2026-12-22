@@ -22,6 +22,6 @@ The Coloratura is a festival of [[chromaticism|Chromatican]] origin that functio
 
 The Coloratura takes place during the intercalary period between years, lasting one day in a regular year and two days in a leap year.
 
-During this period, the [[chromacy|Chromacy]] teaches that Lady Chroma turns a blind eye, and that so should everyone else, deeming it a period of unrecorded time. People are therefore granted full freedom of action, regardless of how taboo their behaviour might otherwise be, without fear of social or spiritual condemnation. All tarnish accumulated during the Coloratura is washed away at the beginning of the new year.
+During this period, people are granted full freedom of action, regardless of how taboo their behaviour might otherwise be, without fear of social or spiritual condemnation. As this is a period is outside of the year, tarnish fails to accumulate.
 
 Laws remain in effect, but are enforced to a lesser degree. Any actions committed during the Coloratura that could endanger the lives of others are still subject to punishment afterwards. As the Coloratura is regarded as an unrecorded period of time, it is considered a matter of social courtesy not to discuss the events that take place during it.
