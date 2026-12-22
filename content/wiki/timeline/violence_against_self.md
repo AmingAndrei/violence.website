@@ -17,6 +17,6 @@ The Violence Against Self (~5000 [[timeline|AAV]]) was the event that birthed th
 
 The exact details were lost to time, but it is known to have revolved around a conflict between Adam, the First [[humans|Revolution]], and Minos, Judge of the [[angels|Angels]].
 
-Adam carved a daughter out of his own spirit, Violence Against Nature, allowing [[devils|Devils]] to take shape out of [[anima|Anima]] itself, and transformed the tool used into the [[shaper|Shaper]]. What remained of his mind tore apart and became Violence Against God and Violence Against Art, while the left-over corpse became the substrate of the _Etz Chaim_, the tree around which [[pandiavolum|Pandiavolum]] would later be built.
+Adam carved Violence Against Nature out of his own spirit, consequently allowing [[devils|Devils]] to take shape out of [[anima|Anima]] itself, and transforming the tool used into the [[shaper|Shaper]]. What remained of his mind tore apart and became Violence Against God and Violence Against Art, while the left-over corpse became the substrate of the _Etz Chaim_, the tree around which [[pandiavolum|Pandiavolum]] would later be built.
 
 The act forced the [[nightmare_shackles|Nightmare Shackles]] into existence as a counterbalance, and the [[angels|Angels]] went into hiding.
