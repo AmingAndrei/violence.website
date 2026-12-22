@@ -30,4 +30,4 @@ All living organisms absorb Anima as long as they remain alive. [[devils|Devils]
 
 All beings leave patterned imprints on the field. As a result, Anima stores all past and present life forms, and even future or theoretical life forms that may never exist. When the last member of a type dies on [[sol|Sol]], the type manifests as a living population in the [[flipside|FLIPSIDE]].
 
-Violence Against Nature can use the wider Anima field to communicate with [[devils|Devils]] and to command them by screaming, sending ripples that instantly reach all [[devils|Devils]], everywhere, compelling them to do as told.
+Violence Against Nature can use the wider Anima field to communicate with [[devils|Devils]], mostly used to command them by screaming, sending ripples that instantly reach all [[devils|Devils]], everywhere, compelling them to do as told.
