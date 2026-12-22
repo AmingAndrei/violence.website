@@ -56,7 +56,7 @@ Generally, these transformations will fall into three categories:
 Hybrids in this state will also constantly regenerate, able to recover from almost all injuries, including those done to the central nervous system, as it will rebuild the body around the genetic blueprint acquired during fusion.
 ## …/silver_blood
 
-The [[blood]] of hybrid will turn silver and become extremely toxic for other beings, and only mildly unpleasant for other [[devils|Devils]].
+The [[blood]] of hybrid will turn silver and become extremely toxic to other beings.
 # .limitations
 <div class="bestiary-divider"></div>
 
