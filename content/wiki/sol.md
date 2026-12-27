@@ -73,7 +73,7 @@ Compared to the [[flipside|FLIPSIDE]], Sol has ~1/20th of its base [[anima|Anima
 <a href="/wiki/sol/rojachert_tunnels" class="curses-card">
 	<span class="curses-card__hole"></span>
 	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
-    <div class="curses-card__name">.rojachert_tunnels</div>
+    <div class="curses-card__name">.rojachert<wbr>_tunnels</div>
 </a>
 
 </div>

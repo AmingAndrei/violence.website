@@ -27,7 +27,7 @@ The Supreme Acts are a trio of physical embodiments of violence of the highest d
 - Violence Against Art;
 - Violence Against Nature.
 
-Their authority is granted by their virtual immortality. While they can be killed (which is by itself a very difficult to nearly impossible task), their bodies will disintegrate into red dust immediately after death or injury, and will revive after 3 days at a random location in the [[flipside|FLIPSIDE]], completely unharmed. 
+Their authority is granted by their immortality. While they can be killed (which is by itself a very difficult to nearly impossible task), their bodies will disintegrate into red dust immediately after death or injury, and will revive after 3 days at a random location in the [[flipside|FLIPSIDE]], completely unharmed. They rule from within [[pandiavolum|Pandiavolum]], their thrones sitting in the [[praetorian_tribunal|Praetorian Tribunal]].
 
 The [[cursed_nails|Cursed Nails]] were created by the [[angels|Angels]] as a way of bypassing their immortality, although most of them were destroyed by Violence Against Nature before they could be used.
 # .assets
