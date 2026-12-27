@@ -16,7 +16,7 @@ Sol is the home world of [[humans|humanity]]. It is an ocean world with a circum
 
 After the [[devil_parade|Parade]] in 0 [[timeline|AAV]]/[[timeline|AV]], the temperature of the planet dropped globally to -20 °C, the [[toxin]] appeared, the magnetosphere disappeared, along with the Sun and all other observable celestial bodies, with the exception of the Moon. Currently, most heat reaching the surface is either of geothermal origin, or provided by the many dormant [[circuit_titans|Circuit Titans]] inhabiting the planet. The [[devil_parade|Parade]] killed ~99% of all life on Sol, leaving it a monument to **TREACHERY**. Most of the surviving [[humans]] live in [[city_zero|City Zero]].
 
-Compared to the [[flipside|FLIPSIDE]], Sol has a rather low [[anima|Anima]] resonance, making [[devils|Devils]] significantly weaker in this dimension. This effect is felt by other [[daemons|Daemons]] as well.
+Compared to the [[flipside|FLIPSIDE]], Sol has ~1/20th of its base [[anima|Anima]] resonance, supplied by what seeps through the eroding boundary. This primarily affects [[devils|Devils]], significantly weakening them, but is felt by other [[daemons|Daemons]] as well.
 
 ---
 
@@ -68,6 +68,12 @@ Compared to the [[flipside|FLIPSIDE]], Sol has a rather low [[anima|Anima]] reso
 	<span class="curses-card__hole"></span>
 	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
     <div class="curses-card__name">.rojachert</div>
+</a>
+
+<a href="/wiki/sol/rojachert_tunnels" class="curses-card">
+	<span class="curses-card__hole"></span>
+	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="curses-card__name">.rojachert_tunnels</div>
 </a>
 
 </div>

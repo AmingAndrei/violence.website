@@ -12,7 +12,7 @@ aliases:
 
 <div class="bestiary-image--angel"> <img src="/assets/placeholder.gif" alt="ANGEL" /> </div>
 
-Angels are divine beings residing on [[sol|Sol]]'s moon.
+Angels are beings of divine caste, residing on [[sol|Sol]]'s moon.
 
 Angels are humanoid, typically reaching ~2 m in height. Their bodies are covered in white porcelain, which encases an undifferentiated fleshy interior. The porcelain can crack and shatter under sufficient force, but damage can be repaired by reassembling the shards; once healed, the repaired areas are marked by gold cracks. Angels have white hair, lack noses, and possess eyes with black sclera and individually distinct, vibrantly coloured irises. Some have wings, while others do not.
 

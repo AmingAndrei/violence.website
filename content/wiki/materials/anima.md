@@ -18,15 +18,15 @@ aliases:
   <img src="/assets/placeholder_icon.svg" alt="Anima"/>
 </div>
 
-Anima is the fundamental vital force animating all living beings, and the substance the 'spirit' of living beings is composed of.
+Anima is the fundamental vital force animating all living beings, and the substance the 'spirit' of living beings is composed of. It exists simultaneously as a field, a wave and a particle, and is normally imperceptible. 
 # .source
 <div class="bestiary-divider"></div>
 
-Anima is everywhere across [[sol|Sol]] and the [[flipside|FLIPSIDE]], acting as a field permeating the entire physical world. Although it is inexhaustible, some locations can exhibit higher resonances than others, such as in the [[flipside|FLIPSIDE]], where the resonance scales as one gets closer to [[pandiavolum|Pandiavolum]].
+Anima is everywhere across [[sol|Sol]] and the [[flipside|FLIPSIDE]]. It originates in the [[flipside|FLIPSIDE]], seeping into [[sol|Sol]]'s universe through the eroding boundary between them. Although it is inexhaustible, some locations exhibit higher resonances than others, climbing to a peak at [[pandiavolum|Pandiavolum]]. [[sol|Sol]]'s resonance is ~1/20th of the [[flipside|FLIPSIDE]]'s base.
 # .properties
 <div class="bestiary-divider"></div>
 
-All living organisms absorb Anima as long as they remain alive. [[devils|Devils]] have the greatest Anima draw, being entirely made of it, and their bodies consequently act as an amplifier, increasing the local resonance around their vicinity. Locations with a very low or no Anima resonance are barren and devoid of life, and any being that enters such an area will die from deprivation.
+All living organisms absorb and consume Anima particles as long as they remain alive. [[devils|Devils]] have the greatest Anima draw, being entirely made of it, and their bodies consequently act as an amplifier, pulling in more particles than they use and increasing the local resonance around their vicinity. Locations with a very low or no Anima resonance are barren and devoid of life, and any being that enters such an area will quickly die.
 
 All beings leave patterned imprints on the field. As a result, Anima stores all past and present life forms, and even future or theoretical life forms that may never exist. When the last member of a type dies on [[sol|Sol]], the type manifests as a living population in the [[flipside|FLIPSIDE]].
 

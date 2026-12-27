@@ -22,8 +22,10 @@ The toxin is an incredibly deadly gas, created by Violence Against God as a weap
 # .source
 <div class="bestiary-divider"></div>
 
-The toxin was first deployed during the [[devil_parade|Parade]], and is now found throughout the entirety of [[Sol]], as high as its exosphere and as low as its ocean floor.
+The toxin was first deployed during the [[devil_parade|Parade]], and is now found throughout the entirety of [[Sol]].
 # .properties
 <div class="bestiary-divider"></div>
 
-The toxin is pink, iridescent, non-flammable, odourless, and extremely dangerous to all forms of life on [[sol|Sol]] and to [[angels|Angels]]. Once inhaled, it will cause choking, coughing fits, and death in less than a minute. Survival is possible if treated fast enough, although it will leave behind extreme internal damage and scarring, including neuronal damage. [[daemons|Daemons]] and [[humans|Revolutions]] are completely immune to its effects. There is no way to destroy or neutralise it.
+The toxin is pink, iridescent, non-flammable, odourless, and extremely dangerous to all forms of life on [[sol|Sol]] and to [[angels|Angels]]. Once diffused in a liquid, it lowers its freezing temperature by at least 50 °C. There is no way to destroy or neutralise it.
+
+Once inhaled, it will cause choking, coughing fits, and death in less than a minute. Survival is possible if treated fast enough, although it will leave behind extreme internal damage and scarring, including neuronal damage. [[daemons|Daemons]] and [[humans|Revolutions]] are completely immune to its effects.

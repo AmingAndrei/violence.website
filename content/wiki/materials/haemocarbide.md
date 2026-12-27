@@ -26,4 +26,4 @@ Haemocarbide is created from [[blood]]. It naturally grows along the banks of th
 # .properties
 <div class="bestiary-divider"></div>
 
-As a result of being made from [[blood]], the structure of haemocarbide is internally reinforced by [[anima|Anima]] incorporated in it during crystallisation. While it may share similarities with iron, the structure of haemocarbide is more similar to that of diamond and other carbon-based materials. It's an extremely tough and hard metal, with a density similar to that of silver.
+As a result of being made from [[blood]], the structure of haemocarbide is internally reinforced by the [[anima|Anima]] particles trapped within during crystallisation. While it may share similarities with iron, the structure of haemocarbide is more similar to that of diamond and other carbon-based materials. It's an extremely tough and hard metal, with a density similar to that of silver.

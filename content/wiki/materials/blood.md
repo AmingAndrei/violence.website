@@ -26,4 +26,4 @@ Blood is found and produced in the bodies of nearly all living beings, and is th
 # .properties
 <div class="bestiary-divider"></div>
 
-Blood is rich in concentrated [[anima|Anima]], existing as a direct, physical manifestation of it. However, the [[anima|Anima]] will dissipate within seconds of the blood leaving the body, or after being extracted from the [[phlegethon|Phlegethon]].
+Blood is has high concentrations of [[anima|Anima]] particles, so much so that it acts as a physical form of [[anima|Anima]]. However, the particles will dissipate within seconds of the blood leaving the body, or after being extracted from the [[phlegethon|Phlegethon]].

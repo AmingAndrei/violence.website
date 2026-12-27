@@ -38,7 +38,7 @@ The currently used eras are Ante Anno Violentiae (AAV) and Anno Violentiae (AV),
       <span class="timeline__frame" style="background-image:url('/assets/placeholder.gif');"></span>
       <span class="timeline__caption">
         <span class="timeline__date">~4900 AAV~</span>
-        <span class="timeline__name">FAELINAR'S DISSAPEARANCE</span>
+        <span class="timeline__name">FAELINAR'S DISAPPEARANCE</span>
       </span>
       <span class="timeline__perf"></span>
     </span>

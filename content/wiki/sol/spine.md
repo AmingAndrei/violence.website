@@ -15,7 +15,7 @@ The Spine is a gigantic structure located at the centre of [[city_zero|City Zero
 
 ## …/outside
 
-The Spine is a ~7 km tall tower, constructed out of jagged, interwoven and welded together metal plates and parts. Parts of support extend into the city's [[foundation]].
+The Spine is a ~7 km tall tower, constructed out of jagged, interwoven and welded together metal plates and parts. Part of its roots extend into the [[rojachert_tunnels|Rojachert tunnels]] and into [[city_zero|City Zero]]'s [[foundation]].
 ## …/inside
 
 The inside of the Spine is significantly bigger than its outside. The architecture is non-linear and constantly altering itself as it goes up, making it extremely hostile to anyone trying to traverse it.
