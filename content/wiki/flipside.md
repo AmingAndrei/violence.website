@@ -38,10 +38,10 @@ The [[flipside|FLIPSIDE]] is dimensionally expanding. Its negation effect steadi
     <div class="curses-card__name">.library_of<wbr>_alexia</div>
 </a>
 
- <a href="/wiki/flipside/tribunal" class="curses-card">
+ <a href="/wiki/flipside/praetorian_tribunal" class="curses-card">
 	<span class="curses-card__hole"></span>
 	<div class="curses-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
-    <div class="curses-card__name">.tribunal</div>
+    <div class="curses-card__name">.praetorian<wbr>_tribunal</div>
 </a>
 
  <a href="/wiki/flipside/styx" class="curses-card">
