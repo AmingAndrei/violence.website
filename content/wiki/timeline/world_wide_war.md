@@ -16,7 +16,7 @@ aliases:
 
 The World Wide War (WWW, 28.07.92 [[timeline|AAV]]-06.08.52 [[timeline|AAV]]) was a 40 year global conflict started by Violence Against Art with the goal of birthing a [[humans|Revolution]].
 
-The actual inciting event that started the war was lost to time, but it is known Violence Against Art was the one that orchestrated it. Within a few months of the start of the war in 28.07.92 [[timeline|AAV]], every single nation on [[Sol]] joined.
+The actual inciting event that started the war was lost to time, but it is known Violence Against Art was the one that orchestrated it. Within a few months of the start of the war in 28.07.92 [[timeline|AAV]], every single territory on [[Sol]] became a war front.
 
 While it started as trench warfare, the war quickly evolved, becoming a period of massive technological progress, as nations tried to one-up each other in a constant arms-race. Chemical weaponry was used, including preserved [[chalk|Chalk]] samples from during the [[chalk_plague|Chalk Plague]]. Research in biology, engineering and computing skyrocketed, creating the basis for the [[radio_computer_network|Radio Computer Network]] and robotic automation, along with the discovery of [[blood]] being an exceptional fuel source.
 

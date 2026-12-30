@@ -34,11 +34,65 @@ Each individual Devil creates a noticeable amplifier effect, causing the immedia
 
 <div class="bestiary-grid--devils">
 
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">0</div>
+</a>
+
+<a href="/wiki/daemons/devils/kirlian_mimics" class="devil-card">
+  <div class="devil-card__inner">
+    <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="devil-card__bar"></div>
+    <div class="devil-card__name">KIRLIAN MIMICS</div>
+  </div>
+</a>
+
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">2</div>
+</a>
+
 <a href="/wiki/daemons/devils/crimson_nymphs" class="devil-card">
   <div class="devil-card__inner">
     <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
     <div class="devil-card__bar"></div>
     <div class="devil-card__name">CRIMSON NYMPHS</div>
+  </div>
+</a>
+
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">4</div>
+</a>
+
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">5</div>
+</a>
+
+<a href="/wiki/daemons/devils/clutch_beetles" class="devil-card">
+  <div class="devil-card__inner">
+    <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="devil-card__bar"></div>
+    <div class="devil-card__name">CLUTCH BEETLES</div>
+  </div>
+</a>
+
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">7</div>
+</a>
+
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">8</div>
+</a>
+
+<a href="/wiki/daemons/devils/stone_wyrms" class="devil-card">
+  <div class="devil-card__inner">
+    <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
+    <div class="devil-card__bar"></div>
+    <div class="devil-card__name">STONE WYRMS</div>
   </div>
 </a>
 
@@ -50,28 +104,14 @@ Each individual Devil creates a noticeable amplifier effect, causing the immedia
   </div>
 </a>
 
-<a href="/wiki/daemons/devils/kirlian_mimics" class="devil-card">
-  <div class="devil-card__inner">
-    <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
-    <div class="devil-card__bar"></div>
-    <div class="devil-card__name">KIRLIAN MIMICS</div>
-  </div>
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">11</div>
 </a>
 
-<a href="/wiki/daemons/devils/clutch_beetles" class="devil-card">
-  <div class="devil-card__inner">
-    <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
-    <div class="devil-card__bar"></div>
-    <div class="devil-card__name">CLUTCH BEETLES</div>
-  </div>
-</a>
-
-<a href="/wiki/daemons/devils/tyndall_hounds" class="devil-card">
-  <div class="devil-card__inner">
-    <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
-    <div class="devil-card__bar"></div>
-    <div class="devil-card__name">TYNDALL HOUNDS</div>
-  </div>
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">12</div>
 </a>
 
 <a href="/wiki/daemons/devils/gordian_gorgons" class="devil-card">
@@ -82,6 +122,16 @@ Each individual Devil creates a noticeable amplifier effect, causing the immedia
   </div>
 </a>
 
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">14</div>
+</a>
+
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">15</div>
+</a>
+
 <a href="/wiki/daemons/devils/ruiner_moths" class="devil-card">
   <div class="devil-card__inner">
     <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
@@ -90,11 +140,16 @@ Each individual Devil creates a noticeable amplifier effect, causing the immedia
   </div>
 </a>
 
-<a href="/wiki/daemons/devils/stone_wyrms" class="devil-card">
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">17</div>
+</a>
+
+<a href="/wiki/daemons/devils/tyndall_hounds" class="devil-card">
   <div class="devil-card__inner">
     <div class="devil-card__image" style="background-image:url('/assets/placeholder.gif');"></div>
     <div class="devil-card__bar"></div>
-    <div class="devil-card__name">STONE WYRMS</div>
+    <div class="devil-card__name">TYNDALL HOUNDS</div>
   </div>
 </a>
 
@@ -104,6 +159,11 @@ Each individual Devil creates a noticeable amplifier effect, causing the immedia
     <div class="devil-card__bar"></div>
     <div class="devil-card__name">CIRCUIT TITANS</div>
   </div>
+</a>
+
+<a href="#" class="bestiary-card--placeholder">
+  <div class="bestiary-card--placeholder__image"></div>
+  <div class="bestiary-card--placeholder__label">20</div>
 </a>
 
 <a href="/wiki/daemons/devils/steel_sharks" class="devil-card">

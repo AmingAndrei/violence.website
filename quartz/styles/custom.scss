@@ -2412,11 +2412,12 @@ a.timeline__item--yellow:hover .timeline__name {
   background: rgba(20,20,20,0.9);
   text-align: center;
   color: #ccc;
-  font-size: 0.75rem;
+  font-size: 1.25rem;
   letter-spacing: 0.18em;
   box-sizing: border-box;
 
   @media (max-width: 768px) {
+    font-size: 0.85rem;
     border-top-width: 3px;
     padding: 6px 4px;
   }
