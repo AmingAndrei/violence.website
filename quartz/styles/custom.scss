@@ -1466,6 +1466,7 @@ a.timeline__item--yellow:hover .timeline__name {
     display: block;
     width: 300px;
     height: auto;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -1956,6 +1957,7 @@ a.timeline__item--yellow:hover .timeline__name {
     display: block;
     width: 300px;
     height: auto;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -2047,6 +2049,7 @@ a.timeline__item--yellow:hover .timeline__name {
     display: block;
     width: 300px;
     height: auto;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -2199,6 +2202,7 @@ a.timeline__item--yellow:hover .timeline__name {
     display: block;
     width: 300px;
     height: auto;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -2290,6 +2294,7 @@ a.timeline__item--yellow:hover .timeline__name {
     display: block;
     width: 300px;
     height: auto;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -2381,6 +2386,7 @@ a.timeline__item--yellow:hover .timeline__name {
     display: block;
     width: 300px;
     height: auto;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -2579,6 +2585,7 @@ a.timeline__item--yellow:hover .timeline__name {
     position: relative;
     z-index: 1;
     filter: brightness(0.95);
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -2626,7 +2633,7 @@ a.timeline__item--yellow:hover .timeline__name {
   }
 }
 
-// ─── Hex Tiles (Locations) ──────────────────────────────────────────────────
+// ─── Hex Tiles ──────────────────────────────────────────────────
 .hex-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -2849,6 +2856,7 @@ a.timeline__item--yellow:hover .timeline__name {
     aspect-ratio: 1/1;
     object-fit: cover;
     border-radius: 4px;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -2931,7 +2939,7 @@ a.timeline__item--yellow:hover .timeline__name {
 .absolutes-image {
   float: left;
   position: relative;
-  margin: 14px 74px 30px 14px; // extra room so the outside-sitting brackets don't crowd the text
+  margin: 14px 74px 30px 14px;
   line-height: 0;
 
   img {
@@ -2939,6 +2947,7 @@ a.timeline__item--yellow:hover .timeline__name {
     width: 300px;
     aspect-ratio: 1/1;
     object-fit: cover;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
