@@ -6,6 +6,7 @@ tags:
 aliases:
   - AAV
   - AV
+  - AAV/AV
 ---
 <br><a href="/wiki" class="nav-button">← WIKI</a>
 <br>

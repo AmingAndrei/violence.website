@@ -18,10 +18,10 @@ The Acheron project was a clandestine research project responsible for officiall
 # .history
 <div class="bestiary-divider"></div>
 
-The Acheron project was founded in 33 [[timeline|AAV]] by the [[world_authority|World Authority]]. In 32 [[timeline|AAV]], Mihaela Rebreanu became the director of the entire project, up until its dissolution in 0 [[timeline|AAV]]/[[timeline|AV]].
+The Acheron project was founded in 33 [[timeline|AAV]] by the [[world_authority|World Authority]]. In 32 [[timeline|AAV]], Mihaela Rebreanu became the director of the entire project, up until its dissolution in 0 [[timeline|AAV/AV]].
 # .goals
 <div class="bestiary-divider"></div>
 
 The goal of the Acheron project started as the research of certain aberrant phenomena across the globe. After Mihaela's enrollment in 33 [[timeline|AAV]], the project soon established a passage through to the [[flipside|FLIPSIDE]], and managed to make contact with Violence Against Art, who provided valuable help to the group.
 
-The project dissolved after Violence Against Art triggered the [[devil_parade|Parade]] in 0 [[timeline|AAV]]/[[timeline|AV]]. Its expedition branch, nicknamed 'Team Ultraviolet', became the current [[ultraviolet|Ultraviolet]] organisation, and most of the technological infrastructure and living staff got folded into the [[pale|Pale]].
+The project dissolved after Violence Against Art triggered the [[devil_parade|Parade]] in 0 [[timeline|AAV/AV]]. Its expedition branch became the current [[ultraviolet|Ultraviolet]] organisation, and most of the technological infrastructure and living staff got folded into the [[pale|Pale]].

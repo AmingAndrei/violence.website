@@ -143,6 +143,14 @@ article td {
   }
 }
 
+article a.internal:not(:has(*), .nav-button, .tag-link, [data-footnote-ref], [data-footnote-backref]) {
+  background-color: transparent;
+  padding: 0;
+
+  &::before { content: "["; }
+  &::after  { content: "]"; }
+}
+
 // ─── Workskin ─────────────────────────────────────────────────────────────────
 
 @font-face {
@@ -348,8 +356,9 @@ article td {
 
   img {
     display: block;
-    width: 250px;
+    width: 255px;
     height: auto;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
@@ -621,6 +630,17 @@ article td {
         min-width: 32px;
       }
     }
+  }
+}
+
+.ch-tl,
+.ch-tl-yellow,
+.ch-tl-cyan,
+.ch-tl-magenta,
+.ch-tl-key {
+  a,
+  .ch-text {
+    background: transparent !important;
   }
 }
 

@@ -20,7 +20,7 @@ The FLIPSIDE imposes a negation effect onto all matter which is not native to th
 
 The FLIPSIDE is also home to every type to have gone extinct on [[sol|Sol]]. When this happens, the type's [[anima|Anima]] pattern get stuck in a state of **LIMBO** and condense in the FLIPSIDE as a living population. And because they form inside the dimension, they are not subject to its negation effect. If the type goes extinct in the FLIPSIDE, it is gone forever.
 
-The [[flipside|FLIPSIDE]] is dimensionally expanding. Its negation effect steadily erodes the boundary separating it from [[sol|Sol]]'s universe, driving it back and claiming the space left behind. This means that as the FLIPSIDE is increasing in size, [[sol|Sol]]'s universe in shrinks. While this advance was almost negligible in the past, it accelerated significantly after the arrival of the [[supreme_acts_of_violence|Supreme Acts of Violence]].
+The [[flipside|FLIPSIDE]] is dimensionally expanding. Its negation effect steadily erodes the boundary separating it from [[sol|Sol]]'s universe, driving it back and claiming the space left behind. This means that as the FLIPSIDE is increasing in size, [[sol|Sol]]'s universe in shrinks. While this advance was almost negligible in the past, it accelerated significantly after the arrival of the [[supreme_acts_of_violence|Supreme Acts]].
 
 ---
 

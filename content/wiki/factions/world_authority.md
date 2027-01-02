@@ -17,7 +17,7 @@ aliases:
   <img src="/assets/placeholder_icon.svg" alt="World Authority"/>
 </div>
 
-The World Authority (24.08.52 [[timeline|AAV]]-11.03.0 [[timeline|AAV]]/[[timeline|AV]]) was an international intergovernmental organisation established with the goal of preventing another [[world_wide_war|World Wide War]].
+The World Authority (24.08.52 [[timeline|AAV]]-11.03.0 [[timeline|AAV/AV]]) was an international intergovernmental organisation established with the goal of preventing another [[world_wide_war|World Wide War]].
 # .purpose
 <div class="bestiary-divider"></div>
 

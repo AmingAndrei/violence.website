@@ -76,7 +76,7 @@ Vectors use a form of processed [[anima|Anima]] as fuel, siphoned from their env
 
 Each Vector has its own [[anima|Anima]] cost, which draws on the internal capacity to function, with some being more efficient cost-wise than others. Overuse will quickly burn through [[anima|Anima]] reserves, with the bandwidth limiting how fast they can replenish.
 
-The siphon's efficiency is influenced by the local [[anima|Anima]] resonance and by the [[vespers|Vesper]]'s own malice, directly increasing with their malice towards the target.
+The Vector and siphon's strength and efficiency are influenced by the local [[anima|Anima]] resonance and by the [[vespers|Vesper]]'s own malice, directly increasing with their malice towards the target.
 ## …/sandbox_limitations
 
 Sandboxes are extremely hard to deploy, only used by a handful of skilled [[vespers|Vespers]], and most of whom use a pre-existing boundary instead of creating their own. You need not only skill, focus, and understanding of your Root Vector, but also enough [[anima|Anima]] reserves, although practice and understanding of the background code can allow for more efficient [[anima|Anima]] usage.
